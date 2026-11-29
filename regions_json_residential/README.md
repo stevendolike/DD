@@ -71,4 +71,4 @@
 | Vodafone West GmbH | DE | 1 |
 | Ziggo Consumers | NL | 1 |
 ---
-*最後更新：2026-11-28 13:47 UTC*
+*最後更新：2026-11-29 02:53 UTC*
