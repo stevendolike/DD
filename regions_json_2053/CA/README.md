@@ -1,6 +1,6 @@
 # CA （純 IP）
 
-**共 5 條** · [返回主頁](../../README.md)
+**共 6 條** · [返回主頁](../../README.md)
 
 [📥 整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/CA/_all.txt)
 
@@ -8,8 +8,9 @@
 |------|--------|---------|
 | DigitalOcean, LLC | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/CA/DigitalOcean%2C%20LLC.txt) |
 | Graeme Tee | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/CA/Graeme%20Tee.txt) |
+| Leaseweb Canada Inc | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/CA/Leaseweb%20Canada%20Inc.txt) |
 | Linode | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/CA/Linode.txt) |
 | OVH Hosting, Inc | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/CA/OVH%20Hosting%2C%20Inc.txt) |
 
 ---
-*最後更新：2026-11-30 03:13 UTC*
+*最後更新：2026-11-30 16:26 UTC*

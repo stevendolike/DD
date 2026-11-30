@@ -1,6 +1,6 @@
 # 家庭寬帶（全部 Port）
 
-**共 73 條** · [返回主頁](../README.md)
+**共 72 條** · [返回主頁](../README.md)
 
 📥 [整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/_all.txt)
 
@@ -18,7 +18,6 @@
 | GE | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/GE.txt) |
 | HK | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/HK.txt) |
 | ID | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/ID.txt) |
-| IR | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/IR.txt) |
 | JP | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/JP.txt) |
 | KR | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/KR.txt) |
 | NL | 7 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/NL.txt) |
@@ -29,7 +28,7 @@
 
 ## 📋 納入清單（命中嘅 ISP 組織）
 
-共 **37** 個 ISP 組織命中（改 `residential.py` 調整關鍵字）
+共 **36** 個 ISP 組織命中（改 `residential.py` 調整關鍵字）
 
 | ISP 組織 | 國家 | 條目數 |
 |---------|------|--------|
@@ -56,7 +55,6 @@
 | NTT America, Inc | US | 2 |
 | Optimum Online | US | 1 |
 | Orange S.A | FR | 3 |
-| PCCWG INTERNAL | IR | 1 |
 | PT. Telekomunikasi Selular (Telkomsel) Indonesia | ID | 1 |
 | SILKNET BROADBAND | GE | 3 |
 | SK Broadband Co Ltd | KR | 5 |
@@ -71,4 +69,4 @@
 | Vodafone West GmbH | DE | 1 |
 | Ziggo Consumers | NL | 1 |
 ---
-*最後更新：2026-11-30 03:13 UTC*
+*最後更新：2026-11-30 16:26 UTC*
