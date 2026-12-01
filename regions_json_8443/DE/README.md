@@ -109,4 +109,4 @@
 | webtropia dedicated Server by http___www.webtropia.com | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/DE/webtropia%20dedicated%20Server%20by%20http___www.webtropia.com.txt) |
 
 ---
-*最後更新：2026-11-30 16:26 UTC*
+*最後更新：2026-12-01 10:28 UTC*

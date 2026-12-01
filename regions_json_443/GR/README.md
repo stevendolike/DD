@@ -9,4 +9,4 @@
 | GREEN FLOID LLC | 7 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/GR/GREEN%20FLOID%20LLC.txt) |
 
 ---
-*最後更新：2026-11-30 16:26 UTC*
+*最後更新：2026-12-01 10:28 UTC*
