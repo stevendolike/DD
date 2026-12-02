@@ -9,4 +9,4 @@
 | LIGHT NODE LIMITED | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/SA/LIGHT%20NODE%20LIMITED.txt) |
 
 ---
-*最後更新：2026-12-01 23:21 UTC*
+*最後更新：2026-12-02 17:18 UTC*

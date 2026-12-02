@@ -44,4 +44,4 @@
 | Tzulo-DJC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/US/Tzulo-DJC.txt) |
 
 ---
-*最後更新：2026-12-01 23:21 UTC*
+*最後更新：2026-12-02 17:18 UTC*

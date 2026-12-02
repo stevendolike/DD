@@ -9,4 +9,4 @@
 | Contabo GmbH | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/FR/Contabo%20GmbH.txt) |
 
 ---
-*最後更新：2026-12-01 23:21 UTC*
+*最後更新：2026-12-02 17:18 UTC*
