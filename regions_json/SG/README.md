@@ -63,4 +63,4 @@
 | xTom Pty Ltd | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/xTom%20Pty%20Ltd.txt) |
 
 ---
-*最後更新：2026-12-03 04:30 UTC*
+*最後更新：2026-12-03 21:23 UTC*

@@ -18,4 +18,4 @@
 | US | 13 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn_443/US.txt) |
 
 ---
-*最後更新：2026-12-03 04:30 UTC*
+*最後更新：2026-12-03 21:23 UTC*
