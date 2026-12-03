@@ -9,4 +9,4 @@
 | Alibaba Cloud - ID | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/ID/Alibaba%20Cloud%20-%20ID.txt) |
 
 ---
-*最後更新：2026-12-02 17:18 UTC*
+*最後更新：2026-12-03 04:30 UTC*

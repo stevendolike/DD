@@ -1,6 +1,6 @@
 # Port 2053 純 IP（純 IP）
 
-**共 996 條** · [返回主頁](../README.md)
+**共 992 條** · [返回主頁](../README.md)
 
 📥 [整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/_all.txt)
 
@@ -9,22 +9,22 @@
 | AE | 2 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/AE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/AE/_all.txt) |
 | AM | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/AM/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/AM/_all.txt) |
 | AT | 4 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/AT/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/AT/_all.txt) |
-| BE | 3 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/BE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/BE/_all.txt) |
+| BE | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/BE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/BE/_all.txt) |
 | BG | 3 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/BG/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/BG/_all.txt) |
 | BY | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/BY/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/BY/_all.txt) |
-| CA | 6 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/CA/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/CA/_all.txt) |
-| CH | 5 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/CH/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/CH/_all.txt) |
+| CA | 5 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/CA/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/CA/_all.txt) |
+| CH | 4 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/CH/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/CH/_all.txt) |
 | CZ | 5 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/CZ/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/CZ/_all.txt) |
-| DE | 282 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/DE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/DE/_all.txt) |
+| DE | 285 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/DE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/DE/_all.txt) |
 | DK | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/DK/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/DK/_all.txt) |
 | DO | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/DO/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/DO/_all.txt) |
 | EE | 3 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/EE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/EE/_all.txt) |
 | ES | 3 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/ES/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/ES/_all.txt) |
-| FI | 60 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/FI/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/FI/_all.txt) |
+| FI | 57 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/FI/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/FI/_all.txt) |
 | FR | 41 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/FR/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/FR/_all.txt) |
 | GB | 77 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/GB/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/GB/_all.txt) |
 | GE | 2 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/GE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/GE/_all.txt) |
-| HK | 5 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/HK/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/HK/_all.txt) |
+| HK | 4 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/HK/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/HK/_all.txt) |
 | IE | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/IE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/IE/_all.txt) |
 | IN | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/IN/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/IN/_all.txt) |
 | IT | 4 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/IT/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/IT/_all.txt) |
@@ -34,7 +34,7 @@
 | LV | 38 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/LV/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/LV/_all.txt) |
 | MY | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/MY/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/MY/_all.txt) |
 | NL | 312 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/NL/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/NL/_all.txt) |
-| PL | 14 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/PL/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/PL/_all.txt) |
+| PL | 15 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/PL/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/PL/_all.txt) |
 | RO | 4 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/RO/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/RO/_all.txt) |
 | RU | 6 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/RU/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/RU/_all.txt) |
 | SE | 5 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/SE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/SE/_all.txt) |
@@ -43,4 +43,4 @@
 | US | 83 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2053/US/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/US/_all.txt) |
 
 ---
-*最後更新：2026-12-02 17:18 UTC*
+*最後更新：2026-12-03 04:30 UTC*

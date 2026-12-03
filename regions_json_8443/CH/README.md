@@ -1,6 +1,6 @@
 # CH （純 IP）
 
-**共 19 條** · [返回主頁](../../README.md)
+**共 18 條** · [返回主頁](../../README.md)
 
 [📥 整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CH/_all.txt)
 
@@ -9,9 +9,9 @@
 | Datasource AG | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CH/Datasource%20AG.txt) |
 | GLOBAL CONNECTIVITY SOLUTIONS LLP | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CH/GLOBAL%20CONNECTIVITY%20SOLUTIONS%20LLP.txt) |
 | HOSTKEY B.V | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CH/HOSTKEY%20B.V.txt) |
-| Infomaniak Network SA | 13 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CH/Infomaniak%20Network%20SA.txt) |
+| Infomaniak Network SA | 12 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CH/Infomaniak%20Network%20SA.txt) |
 | RouterHosting LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CH/RouterHosting%20LLC.txt) |
 | servinga GmbH | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CH/servinga%20GmbH.txt) |
 
 ---
-*最後更新：2026-12-02 17:18 UTC*
+*最後更新：2026-12-03 04:30 UTC*
