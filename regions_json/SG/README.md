@@ -1,16 +1,16 @@
 # SG
 
-**共 402 條** · [返回主頁](../../README.md)
+**共 401 條** · [返回主頁](../../README.md)
 
 [📥 整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/_all.txt) · [🔒 整合 443 純 IP](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/_all_443.txt)
 
 | 組織 | 條目數 | Raw URL |
 |------|--------|---------|
-| 16 COLLYER QUAY | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/16%20COLLYER%20QUAY.txt) |
+| 16 COLLYER QUAY | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/16%20COLLYER%20QUAY.txt) |
 | 28 Kallang Place # 05-08 Singapore 339518 | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/28%20Kallang%20Place%20%23%2005-08%20Singapore%20339518.txt) |
 | 3NT SOLUTIONS LLP | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/3NT%20SOLUTIONS%20LLP.txt) |
 | 500 Oracle Parkway | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/500%20Oracle%20Parkway.txt) |
-| 6 COLLYER QUAY | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/6%20COLLYER%20QUAY.txt) |
+| 6 COLLYER QUAY | 6 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/6%20COLLYER%20QUAY.txt) |
 | 71 Ayer Rajah Crescent # 03-18f | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/71%20Ayer%20Rajah%20Crescent%20%23%2003-18f.txt) |
 | ACEVILLE PTE.LTD | 12 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/ACEVILLE%20PTE.LTD.txt) |
 | AKILE LTD | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/AKILE%20LTD.txt) |
@@ -32,14 +32,14 @@
 | DigitalOcean, LLC | 152 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/DigitalOcean%2C%20LLC.txt) |
 | FDCservers.net | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/FDCservers.net.txt) |
 | FIRST SERVER, SOCIEDAD LIMITADA | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/FIRST%20SERVER%2C%20SOCIEDAD%20LIMITADA.txt) |
-| GREEN FLOID LLC | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/GREEN%20FLOID%20LLC.txt) |
+| GREEN FLOID LLC | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/GREEN%20FLOID%20LLC.txt) |
 | HOSTHATCH SGP | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/HOSTHATCH%20SGP.txt) |
 | Hetzner Online GmbH | 10 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Hetzner%20Online%20GmbH.txt) |
 | HostHatch Singapore | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/HostHatch%20Singapore.txt) |
 | Huawei-Cloud-SG | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Huawei-Cloud-SG.txt) |
 | IPXO LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/IPXO%20LLC.txt) |
 | JT TELECOM INTERNATIONAL PTE.LTD | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/JT%20TELECOM%20INTERNATIONAL%20PTE.LTD.txt) |
-| LEASEWEB SINGAPORE PTE. LTD | 8 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/LEASEWEB%20SINGAPORE%20PTE.%20LTD.txt) |
+| LEASEWEB SINGAPORE PTE. LTD | 10 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/LEASEWEB%20SINGAPORE%20PTE.%20LTD.txt) |
 | Linode | 7 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Linode.txt) |
 | M1 Ltd | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/M1%20Ltd.txt) |
 | Microsoft Corporation | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Microsoft%20Corporation.txt) |
@@ -53,14 +53,14 @@
 | SAKURA COMMUNICATIONS PTE. LTD | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/SAKURA%20COMMUNICATIONS%20PTE.%20LTD.txt) |
 | SG.GS | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/SG.GS.txt) |
 | THOMAS FAMILY INVESTMENTS LIMITED | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/THOMAS%20FAMILY%20INVESTMENTS%20LIMITED.txt) |
-| The Constant Company, LLC | 24 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/The%20Constant%20Company%2C%20LLC.txt) |
+| The Constant Company, LLC | 23 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/The%20Constant%20Company%2C%20LLC.txt) |
 | UCUL-SG | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/UCUL-SG.txt) |
 | UpCloud Ltd | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/UpCloud%20Ltd.txt) |
 | Vultr Holdings, LLC | 8 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Vultr%20Holdings%2C%20LLC.txt) |
-| WEBHORIZON | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/WEBHORIZON.txt) |
+| WEBHORIZON | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/WEBHORIZON.txt) |
 | ZENLA-1 | 16 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/ZENLA-1.txt) |
 | netcup GmbH | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/netcup%20GmbH.txt) |
 | xTom Pty Ltd | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/xTom%20Pty%20Ltd.txt) |
 
 ---
-*最後更新：2026-12-03 21:23 UTC*
+*最後更新：2026-12-04 05:40 UTC*

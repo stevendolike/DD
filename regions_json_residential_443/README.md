@@ -6,8 +6,9 @@
 
 | 國家 | 條目數 | Raw URL |
 |------|--------|---------|
+| BY | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential_443/BY.txt) |
 | CA | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential_443/CA.txt) |
-| DE | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential_443/DE.txt) |
+| DE | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential_443/DE.txt) |
 | DO | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential_443/DO.txt) |
 | FR | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential_443/FR.txt) |
 | HK | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential_443/HK.txt) |
@@ -20,4 +21,4 @@
 | US | 10 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential_443/US.txt) |
 
 ---
-*最後更新：2026-12-03 21:23 UTC*
+*最後更新：2026-12-04 05:40 UTC*
