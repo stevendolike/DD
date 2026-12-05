@@ -1,6 +1,6 @@
 # RS （純 IP）
 
-**共 5 條** · [返回主頁](../../README.md)
+**共 6 條** · [返回主頁](../../README.md)
 
 [📥 整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RS/_all.txt)
 
@@ -8,6 +8,7 @@
 |------|--------|---------|
 | 3NT SOLUTIONS LLP | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RS/3NT%20SOLUTIONS%20LLP.txt) |
 | Majordomo in Serbia | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RS/Majordomo%20in%20Serbia.txt) |
+| Majordomo net in Serbia | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RS/Majordomo%20net%20in%20Serbia.txt) |
 
 ---
-*最後更新：2026-12-04 10:57 UTC*
+*最後更新：2026-12-05 03:27 UTC*

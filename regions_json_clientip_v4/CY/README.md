@@ -9,4 +9,4 @@
 | Cyprus Telecommunications Authority | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/CY/Cyprus%20Telecommunications%20Authority.txt) |
 
 ---
-*最後更新：2026-12-04 10:57 UTC*
+*最後更新：2026-12-05 03:27 UTC*
