@@ -17,4 +17,4 @@
 | netcup GmbH | 16 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/AT/netcup%20GmbH.txt) |
 
 ---
-*最後更新：2026-12-05 13:56 UTC*
+*最後更新：2026-12-06 03:03 UTC*

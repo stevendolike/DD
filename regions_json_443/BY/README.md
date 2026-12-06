@@ -9,4 +9,4 @@
 | Reliable Software, Ltd | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/BY/Reliable%20Software%2C%20Ltd.txt) |
 
 ---
-*最後更新：2026-12-05 13:56 UTC*
+*最後更新：2026-12-06 03:03 UTC*
