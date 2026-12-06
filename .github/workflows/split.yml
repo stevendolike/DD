@@ -6,8 +6,10 @@ on:
     paths:
       - '.github/workflows/split.yml'   # 改 workflow 即時驗證（數據 commit 唔會觸發，避免循環）
   schedule:
+    - cron: '0 16 * * *'   # 00:00 HKT
     - cron: '0 22 * * *'   # 06:00 HKT
-    - cron: '0 5 * * *'   # 18:00 HKT
+    - cron: '0 4 * * *'    # 12:00 HKT
+    - cron: '0 10 * * *'   # 18:00 HKT
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -106,6 +108,14 @@ jobs:
 
       - name: Split json by region + org
         run: python3 split_json.py
+
+      - name: Guard preferred ASN not empty
+        run: |
+          N=$(python3 -c "import json; d=json.load(open('stats.json')); print(sum(d.get('regions_json_preferred_asn',{}).values()))")
+          echo "優選 ASN 條目：$N"
+          if [ "$N" -eq 0 ]; then
+            echo "⚠️ 優選 ASN 為 0 — asns.py 白名單同 all.json 數據唔匹配（唔會中斷，但分類已失效）"
+          fi
 
       - name: Update README
         env:
