@@ -9,4 +9,4 @@
 | Private Customer | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2096/JP/Private%20Customer.txt) |
 
 ---
-*最後更新：2026-12-06 18:37 UTC*
+*最後更新：2026-12-06 22:42 UTC*

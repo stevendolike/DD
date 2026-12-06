@@ -11,4 +11,4 @@
 | UAB Cherry Servers | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/LT/UAB%20Cherry%20Servers.txt) |
 
 ---
-*最後更新：2026-12-06 18:37 UTC*
+*最後更新：2026-12-06 22:42 UTC*
