@@ -1,23 +1,25 @@
 # 優選 ASN（全部 Port）
 
-**共 590 條** · [返回主頁](../README.md)
+**共 2,428 條** · [返回主頁](../README.md)
 
 📥 [整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/_all.txt)
 
 | 國家 | 條目數 | Raw URL |
 |------|--------|---------|
+| DE | 1,367 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/DE.txt) |
 | HK | 36 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/HK.txt) |
 | JP | 195 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/JP.txt) |
 | KR | 34 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/KR.txt) |
 | SG | 319 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/SG.txt) |
 | TW | 6 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/TW.txt) |
+| US | 471 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/US.txt) |
 
 ## 📋 納入清單
 
 共 **24** 粒 ASN（改 `asns.py` 調整）
 
 > 準則：ASN 直接 peer 中國骨幹（CN2 / CUII / CMI / CTGNet / CUG / 163 / 169 / CM），
-> 且只計 HK / JP / SG / TW / KR / MO 節點（`PREFERRED_REGIONS`）。
+> 且只計 HK / JP / SG / TW / KR / MO / US / DE 節點（`PREFERRED_REGIONS`）。
 > 注意：ASN 有 peer ≠ 每個 IP 都通，GFW 會逐 IP 封鎖；實際可用性仍需自行驗證。
 
 **大型雲廠**
@@ -65,4 +67,4 @@
 | [AS4760](https://bgp.tools/as/4760) | HKT 香港電訊（CMI；HK） |
 
 ---
-*最後更新：2026-12-07 06:08 UTC*
+*最後更新：2026-12-07 06:37 UTC*

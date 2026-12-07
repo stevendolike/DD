@@ -46,9 +46,10 @@ PREFERRED_ASN = {
     4760,    # HKT（CMI；HK）
 }
 
-# 優選 ASN 只計「中國鄰近地區」嘅 IP：即使 ASN 有 CTGNet/CMI peer，
-# 佢喺 NL/DE/US 嘅 IP 對中國一樣唔優化，計入只會令清單失真。
-PREFERRED_REGIONS = {"HK", "JP", "SG", "TW", "KR", "MO"}
+# 優選 ASN 只計指定地區嘅 IP（預設鄰近 + 用戶指定 US/DE）：
+# 即使 ASN 有 CTGNet/CMI peer，佢喺歐洲/美國嘅 IP 對中國未必優化，
+# 但用戶明確要求保留 US/DE，故納入（品質自負）。
+PREFERRED_REGIONS = {"HK", "JP", "SG", "TW", "KR", "MO", "US", "DE"}
 
 # ASN 說明（README「納入清單」用）：ASN → (分類, 說明)
 ASN_INFO = {

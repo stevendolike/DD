@@ -4842,18 +4842,22 @@
     }
   },
   "regions_json_preferred_asn": {
+    "DE": 1367,
     "HK": 36,
     "JP": 195,
     "KR": 34,
     "SG": 319,
-    "TW": 6
+    "TW": 6,
+    "US": 471
   },
   "regions_json_preferred_asn_443": {
+    "DE": 535,
     "HK": 27,
     "JP": 178,
     "KR": 24,
     "SG": 288,
-    "TW": 4
+    "TW": 4,
+    "US": 296
   },
   "regions_json_residential": {
     "CA": 6,
