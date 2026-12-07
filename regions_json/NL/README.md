@@ -1,6 +1,6 @@
 # NL
 
-**共 2,887 條** · [返回主頁](../../README.md)
+**共 2,881 條** · [返回主頁](../../README.md)
 
 [📥 整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/_all.txt) · [🔒 整合 443 純 IP](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/_all_443.txt)
 
@@ -11,12 +11,11 @@
 | 365 Group LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/365%20Group%20LLC.txt) |
 | 3NT SOLUTIONS LLP | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/3NT%20SOLUTIONS%20LLP.txt) |
 | 6 COLLYER QUAY | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/6%20COLLYER%20QUAY.txt) |
-| AEZA GROUP LLC | 26 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/AEZA%20GROUP%20LLC.txt) |
+| AEZA GROUP LLC | 27 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/AEZA%20GROUP%20LLC.txt) |
 | AEZA GROUP Ltd | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/AEZA%20GROUP%20Ltd.txt) |
 | ALEKSEI FEDOROV PR KRUSEVAC | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/ALEKSEI%20FEDOROV%20PR%20KRUSEVAC.txt) |
 | ALEXHOST SRL | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/ALEXHOST%20SRL.txt) |
 | Amsterdam, Netherlands | 140 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Amsterdam%2C%20Netherlands.txt) |
-| Andris Jakovlevs | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Andris%20Jakovlevs.txt) |
 | Anexia Holding GmbH | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Anexia%20Holding%20GmbH.txt) |
 | Anton Levin | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Anton%20Levin.txt) |
 | Arno de Groot Trading As StackICT | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Arno%20de%20Groot%20Trading%20As%20StackICT.txt) |
@@ -41,20 +40,20 @@
 | D4 Networks L.L.C | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/D4%20Networks%20L.L.C.txt) |
 | DataWeb Global Group B.V | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/DataWeb%20Global%20Group%20B.V.txt) |
 | Deployish Limited | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Deployish%20Limited.txt) |
-| Digital City FZE | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Digital%20City%20FZE.txt) |
+| Digital City FZE | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Digital%20City%20FZE.txt) |
 | Digital Hosting Provider LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Digital%20Hosting%20Provider%20LLC.txt) |
 | Digital Ocean, Inc | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Digital%20Ocean%2C%20Inc.txt) |
 | DigitalOcean Amsterdam | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/DigitalOcean%20Amsterdam.txt) |
-| DigitalOcean, LLC | 1,634 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/DigitalOcean%2C%20LLC.txt) |
+| DigitalOcean, LLC | 1,633 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/DigitalOcean%2C%20LLC.txt) |
 | EDIS IPv6 Infrastructure in Netherlands | 6 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/EDIS%20IPv6%20Infrastructure%20in%20Netherlands.txt) |
-| ESTOXY OU | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/ESTOXY%20OU.txt) |
+| ESTOXY OU | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/ESTOXY%20OU.txt) |
 | EUROHOSTER Ltd | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/EUROHOSTER%20Ltd.txt) |
 | EXTRAVM LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/EXTRAVM%20LLC.txt) |
 | Etheron Hosting | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Etheron%20Hosting.txt) |
 | Evoxt.com | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Evoxt.com.txt) |
 | ExpressHost LTD | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/ExpressHost%20LTD.txt) |
 | FDCservers.net | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/FDCservers.net.txt) |
-| FIRST SERVER LIMITED | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/FIRST%20SERVER%20LIMITED.txt) |
+| FIRST SERVER LIMITED | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/FIRST%20SERVER%20LIMITED.txt) |
 | FIRST SERVER, SOCIEDAD LIMITADA | 8 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/FIRST%20SERVER%2C%20SOCIEDAD%20LIMITADA.txt) |
 | FOXCLOUD LLP | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/FOXCLOUD%20LLP.txt) |
 | FiberXpress BV | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/FiberXpress%20BV.txt) |
@@ -68,10 +67,10 @@
 | GREEN FLOID LLC | 17 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/GREEN%20FLOID%20LLC.txt) |
 | Greencloud LLC | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Greencloud%20LLC.txt) |
 | H1CLOUD LTD | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/H1CLOUD%20LTD.txt) |
-| HOSTKEY B.V | 18 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/HOSTKEY%20B.V.txt) |
+| HOSTKEY B.V | 21 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/HOSTKEY%20B.V.txt) |
 | HOSTOFF infrastructure and hosting services | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/HOSTOFF%20infrastructure%20and%20hosting%20services.txt) |
-| HZ Hosting Ltd | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/HZ%20Hosting%20Ltd.txt) |
-| Hizakura B.V | 10 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Hizakura%20B.V.txt) |
+| HZ Hosting Ltd | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/HZ%20Hosting%20Ltd.txt) |
+| Hizakura B.V | 9 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Hizakura%20B.V.txt) |
 | Hollander & Jacobsen UG (haftungsbeschraenkt) | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Hollander%20%26%20Jacobsen%20UG%20%28haftungsbeschraenkt%29.txt) |
 | Host Sailor Ltd | 7 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Host%20Sailor%20Ltd.txt) |
 | HostHatch Inc | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/HostHatch%20Inc.txt) |
@@ -117,7 +116,7 @@
 | Melbikomas UAB | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Melbikomas%20UAB.txt) |
 | Microsoft Limited | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Microsoft%20Limited.txt) |
 | Misaka Network, Inc | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Misaka%20Network%2C%20Inc.txt) |
-| NKtelecom INC | 7 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/NKtelecom%20INC.txt) |
+| NKtelecom INC | 6 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/NKtelecom%20INC.txt) |
 | NetCrafters OU | 7 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/NetCrafters%20OU.txt) |
 | Neterra Ltd | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Neterra%20Ltd.txt) |
 | NovaCloudHosting | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/NovaCloudHosting.txt) |
@@ -138,7 +137,6 @@
 | RCS Technologies FZE LLC | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/RCS%20Technologies%20FZE%20LLC.txt) |
 | RU DOMISHKO | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/RU%20DOMISHKO.txt) |
 | RapidSeedbox Ltd | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/RapidSeedbox%20Ltd.txt) |
-| Retzor-com | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Retzor-com.txt) |
 | RouteLabel V.O.F | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/RouteLabel%20V.O.F.txt) |
 | RouterHosting LLC | 17 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/RouterHosting%20LLC.txt) |
 | RoyaleHosting BV | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/RoyaleHosting%20BV.txt) |
@@ -149,7 +147,7 @@
 | SIA VEESP | 27 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/SIA%20VEESP.txt) |
 | SOLLUTIUM EU Sp z.o.o | 6 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/SOLLUTIUM%20EU%20Sp%20z.o.o.txt) |
 | SPRINTHOST LLP | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/SPRINTHOST%20LLP.txt) |
-| Scaleway - Amsterdam, Netherlands | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Scaleway%20-%20Amsterdam%2C%20Netherlands.txt) |
+| Scaleway - Amsterdam, Netherlands | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Scaleway%20-%20Amsterdam%2C%20Netherlands.txt) |
 | Serverio technologijos MB | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Serverio%20technologijos%20MB.txt) |
 | Serverius Holding B.V | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Serverius%20Holding%20B.V.txt) |
 | Servers.com B.V | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Servers.com%20B.V.txt) |
@@ -172,7 +170,6 @@
 | Timeweb.Cloud LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Timeweb.Cloud%20LLC.txt) |
 | TradeZone LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/TradeZone%20LLC.txt) |
 | TransIP BV | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/TransIP%20BV.txt) |
-| Tube-Hosting | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Tube-Hosting.txt) |
 | UA-Hosting Amsterdam | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/UA-Hosting%20Amsterdam.txt) |
 | UAB Bacloud | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/UAB%20Bacloud.txt) |
 | UAB Linama | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/UAB%20Linama.txt) |
@@ -195,7 +192,7 @@
 | YottaSrc Hosting and Cloud Services | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/YottaSrc%20Hosting%20and%20Cloud%20Services.txt) |
 | ZTV CORP LLC | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/ZTV%20CORP%20LLC.txt) |
 | Ziggo Consumers | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/Ziggo%20Consumers.txt) |
-| as56971 network | 30 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/as56971%20network.txt) |
+| as56971 network | 27 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/as56971%20network.txt) |
 | idhosting.dk | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/idhosting.dk.txt) |
 | lease for Timeweb | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/lease%20for%20Timeweb.txt) |
 | netcup GmbH | 7 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/netcup%20GmbH.txt) |
@@ -204,4 +201,4 @@
 | www.fornex.com, Fornex Hosting S.L | 9 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/www.fornex.com%2C%20Fornex%20Hosting%20S.L.txt) |
 
 ---
-*最後更新：2026-12-07 03:07 UTC*
+*最後更新：2026-12-07 14:20 UTC*
