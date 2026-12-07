@@ -1,0 +1,3673 @@
+{
+ "generated_from": "2026-12-05T06:20:42.088606",
+ "min_ips": 3,
+ "total_asn": 264,
+ "with_cn_peer": 57,
+ "asns": [
+  {
+   "asn": 14061,
+   "ips": 1694,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "DIGITALOCEAN-ASN - DigitalOcean, LLC",
+   "countries": {
+    "NL": 736,
+    "DE": 467,
+    "GB": 209,
+    "SG": 152,
+    "US": 113,
+    "CA": 10,
+    "IN": 6,
+    "AU": 1
+   },
+   "near": {
+    "SG": 152
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 24940,
+   "ips": 456,
+   "cn_peers": [
+    "CMI",
+    "CTGNet"
+   ],
+   "holder": "HETZNER-AS Hetzner Online GmbH",
+   "countries": {
+    "DE": 275,
+    "FI": 181
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 20473,
+   "ips": 296,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "AS-VULTR - The Constant Company, LLC",
+   "countries": {
+    "US": 100,
+    "JP": 68,
+    "SG": 33,
+    "NL": 18,
+    "DE": 16,
+    "PL": 10,
+    "KR": 8,
+    "CA": 7,
+    "FR": 7,
+    "SE": 6,
+    "IN": 6,
+    "GB": 4,
+    "MX": 3,
+    "AU": 3,
+    "CL": 2,
+    "IL": 2,
+    "ZA": 2,
+    "ES": 1
+   },
+   "near": {
+    "JP": 68,
+    "KR": 8,
+    "SG": 33
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 31898,
+   "ips": 215,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "ORACLE-BMC-31898 - Oracle Corporation",
+   "countries": {
+    "US": 51,
+    "JP": 48,
+    "SG": 30,
+    "DE": 20,
+    "KR": 16,
+    "CA": 11,
+    "NL": 10,
+    "GB": 6,
+    "AU": 6,
+    "CH": 5,
+    "SE": 3,
+    "AE": 3,
+    "IN": 3,
+    "FR": 2,
+    "CL": 1
+   },
+   "near": {
+    "JP": 48,
+    "KR": 16,
+    "SG": 30
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 16276,
+   "ips": 185,
+   "cn_peers": [
+    "CMI",
+    "CTGNet"
+   ],
+   "holder": "OVH OVH SAS",
+   "countries": {
+    "DE": 44,
+    "GB": 40,
+    "FR": 33,
+    "PL": 27,
+    "CA": 19,
+    "US": 9,
+    "SG": 5,
+    "CH": 4,
+    "AU": 3,
+    "IT": 1
+   },
+   "near": {
+    "SG": 5
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 35916,
+   "ips": 167,
+   "cn_peers": [
+    "CMI"
+   ],
+   "holder": "MULTA-ASN1 - MULTACOM CORPORATION",
+   "countries": {
+    "US": 167
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 63949,
+   "ips": 105,
+   "cn_peers": [
+    "CMI",
+    "CTGNet"
+   ],
+   "holder": "AKAMAI-LINODE-AP - Akamai Connected Cloud",
+   "countries": {
+    "SG": 17,
+    "US": 16,
+    "JP": 16,
+    "DE": 15,
+    "NL": 12,
+    "IN": 10,
+    "GB": 4,
+    "FR": 4,
+    "ES": 3,
+    "CA": 2,
+    "SE": 2,
+    "BR": 2,
+    "IT": 1,
+    "AU": 1
+   },
+   "near": {
+    "JP": 16,
+    "SG": 17
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 16509,
+   "ips": 92,
+   "cn_peers": [
+    "163",
+    "CMI",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "AMAZON-02 - Amazon.com, Inc.",
+   "countries": {
+    "JP": 42,
+    "DE": 14,
+    "SG": 13,
+    "US": 6,
+    "IN": 5,
+    "GB": 3,
+    "SE": 2,
+    "KR": 2,
+    "AU": 2,
+    "CA": 1,
+    "IE": 1,
+    "MY": 1
+   },
+   "near": {
+    "JP": 42,
+    "KR": 2,
+    "SG": 13
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 30058,
+   "ips": 67,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "FDCSERVERS - FDCservers.net",
+   "countries": {
+    "NL": 27,
+    "US": 21,
+    "GB": 16,
+    "SG": 3
+   },
+   "near": {
+    "SG": 3
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 63023,
+   "ips": 45,
+   "cn_peers": [
+    "CMI"
+   ],
+   "holder": "AS-GLOBALTELEHOST - GTHost",
+   "countries": {
+    "DE": 38,
+    "US": 2,
+    "GB": 2,
+    "ES": 2,
+    "FR": 1
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 7488,
+   "ips": 44,
+   "cn_peers": [
+    "CUG"
+   ],
+   "holder": "CNSERVER-AP-AS - CNServer LLC",
+   "countries": {
+    "US": 44
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 9009,
+   "ips": 40,
+   "cn_peers": [
+    "163",
+    "169",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "M247 M247 Europe SRL",
+   "countries": {
+    "DE": 7,
+    "CH": 4,
+    "JP": 3,
+    "FI": 3,
+    "RS": 3,
+    "HK": 3,
+    "US": 2,
+    "NL": 2,
+    "AE": 2,
+    "GB": 1,
+    "FR": 1,
+    "AT": 1,
+    "DK": 1,
+    "CZ": 1,
+    "IT": 1,
+    "BG": 1,
+    "NO": 1,
+    "RO": 1,
+    "SG": 1,
+    "AU": 1
+   },
+   "near": {
+    "JP": 3,
+    "HK": 3,
+    "SG": 1
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 13335,
+   "ips": 36,
+   "cn_peers": [
+    "CMI",
+    "CTGNet"
+   ],
+   "holder": "CLOUDFLARENET - Cloudflare, Inc.",
+   "countries": {
+    "US": 13,
+    "JP": 9,
+    "NL": 2,
+    "EE": 2,
+    "KR": 2,
+    "SG": 2,
+    "ES": 1,
+    "DE": 1,
+    "AT": 1,
+    "FR": 1,
+    "FI": 1,
+    "AE": 1
+   },
+   "near": {
+    "JP": 9,
+    "KR": 2,
+    "SG": 2
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 132203,
+   "ips": 35,
+   "cn_peers": [
+    "CMI",
+    "CTGNet"
+   ],
+   "holder": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",
+   "countries": {
+    "SG": 17,
+    "US": 11,
+    "KR": 3,
+    "CN": 2,
+    "DE": 1,
+    "HK": 1
+   },
+   "near": {
+    "KR": 3,
+    "HK": 1,
+    "SG": 17
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 8560,
+   "ips": 28,
+   "cn_peers": [
+    "CMI",
+    "CTGNet"
+   ],
+   "holder": "IONOS-AS IONOS SE",
+   "countries": {
+    "DE": 15,
+    "GB": 5,
+    "US": 4,
+    "ES": 4
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 149440,
+   "ips": 24,
+   "cn_peers": [
+    "CUG"
+   ],
+   "holder": "EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.",
+   "countries": {
+    "US": 9,
+    "JP": 5,
+    "NL": 3,
+    "MY": 3,
+    "HK": 2,
+    "GB": 1,
+    "FR": 1
+   },
+   "near": {
+    "JP": 5,
+    "HK": 2
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 29222,
+   "ips": 22,
+   "cn_peers": [
+    "163"
+   ],
+   "holder": "Infomaniak-AS Infomaniak Network SA",
+   "countries": {
+    "CH": 22
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 139659,
+   "ips": 22,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "LUCID-AS-AP - LUCIDACLOUD LIMITED",
+   "countries": {
+    "HK": 22
+   },
+   "near": {
+    "HK": 22
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 202053,
+   "ips": 20,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "UPCLOUD UpCloud Ltd",
+   "countries": {
+    "FI": 11,
+    "NL": 3,
+    "DE": 2,
+    "SG": 2,
+    "SE": 1,
+    "PL": 1
+   },
+   "near": {
+    "SG": 2
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 21859,
+   "ips": 16,
+   "cn_peers": [
+    "CMI",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "ZEN-ECN - Zenlayer Inc",
+   "countries": {
+    "SG": 16
+   },
+   "near": {
+    "SG": 16
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 45102,
+   "ips": 16,
+   "cn_peers": [
+    "163",
+    "CMI",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",
+   "countries": {
+    "JP": 4,
+    "US": 3,
+    "SG": 3,
+    "DE": 2,
+    "MY": 2,
+    "HK": 1,
+    "ID": 1
+   },
+   "near": {
+    "HK": 1,
+    "SG": 3,
+    "JP": 4
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 25820,
+   "ips": 14,
+   "cn_peers": [
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "IT7NET - IT7 Networks Inc",
+   "countries": {
+    "US": 10,
+    "NL": 2,
+    "JP": 2
+   },
+   "near": {
+    "JP": 2
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 8075,
+   "ips": 12,
+   "cn_peers": [
+    "CMI",
+    "CTGNet"
+   ],
+   "holder": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+   "countries": {
+    "US": 4,
+    "IN": 3,
+    "GB": 2,
+    "NL": 1,
+    "SG": 1,
+    "AE": 1
+   },
+   "near": {
+    "SG": 1
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 12876,
+   "ips": 12,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "AS12876 Scaleway SAS",
+   "countries": {
+    "FR": 9,
+    "NL": 3
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 38136,
+   "ips": 10,
+   "cn_peers": [
+    "CMI"
+   ],
+   "holder": "AKARI-NETWORKS-AS-AP - Akari Networks",
+   "countries": {
+    "TW": 6,
+    "SG": 4
+   },
+   "near": {
+    "TW": 6,
+    "SG": 4
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 56630,
+   "ips": 9,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "MELBICOM-EU-AS Melbikomas UAB",
+   "countries": {
+    "NL": 6,
+    "PL": 1,
+    "LT": 1,
+    "LV": 1
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 139341,
+   "ips": 9,
+   "cn_peers": [
+    "CMI",
+    "CTGNet"
+   ],
+   "holder": "ACE-AS-AP - ACE",
+   "countries": {
+    "BR": 3,
+    "US": 2,
+    "NL": 1,
+    "DE": 1,
+    "JP": 1,
+    "SG": 1
+   },
+   "near": {
+    "JP": 1,
+    "SG": 1
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 174,
+   "ips": 8,
+   "cn_peers": [
+    "163",
+    "169",
+    "CMI",
+    "CMI2",
+    "CTGNet",
+    "CUG",
+    "CUII"
+   ],
+   "holder": "COGENT-174 - Cogent Communications, LLC",
+   "countries": {
+    "US": 6,
+    "ES": 1,
+    "NL": 1
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 3214,
+   "ips": 8,
+   "cn_peers": [
+    "CMI",
+    "CMI2",
+    "CN2",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "XTOM xTom GmbH",
+   "countries": {
+    "DE": 5,
+    "NL": 3
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 7018,
+   "ips": 8,
+   "cn_peers": [
+    "163",
+    "169"
+   ],
+   "holder": "ATT-INTERNET4 - AT&T Enterprises, LLC",
+   "countries": {
+    "US": 8
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 979,
+   "ips": 7,
+   "cn_peers": [
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "NETLAB-SDN - NetLab Global",
+   "countries": {
+    "US": 7
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 8796,
+   "ips": 7,
+   "cn_peers": [
+    "CUG"
+   ],
+   "holder": "FD-298-8796 - FASTNET DATA INC",
+   "countries": {
+    "US": 7
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 199524,
+   "ips": 7,
+   "cn_peers": [
+    "163",
+    "169",
+    "CMI",
+    "CMI2",
+    "CN2",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "GCORE G-Core Labs S.A.",
+   "countries": {
+    "HU": 2,
+    "AM": 2,
+    "US": 1,
+    "TR": 1,
+    "IN": 1
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 200019,
+   "ips": 7,
+   "cn_peers": [
+    "CMI"
+   ],
+   "holder": "AlexHost ALEXHOST S.R.L.",
+   "countries": {
+    "MD": 4,
+    "CH": 2,
+    "NL": 1
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 3258,
+   "ips": 6,
+   "cn_peers": [
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "XTOM-JAPAN xTom Japan Corporation",
+   "countries": {
+    "JP": 6
+   },
+   "near": {
+    "JP": 6
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 6939,
+   "ips": 6,
+   "cn_peers": [
+    "163",
+    "169",
+    "CMI",
+    "CMI2",
+    "CN2",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "HURRICANE - Hurricane Electric LLC",
+   "countries": {
+    "US": 3,
+    "NL": 1,
+    "DE": 1,
+    "UA": 1
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 8888,
+   "ips": 6,
+   "cn_peers": [
+    "163",
+    "CMI",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "XTOM xTom Pty Ltd",
+   "countries": {
+    "SG": 6
+   },
+   "near": {
+    "SG": 6
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 35661,
+   "ips": 6,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "VIRTUASYS-EU VIRTUA SYSTEMS SAS",
+   "countries": {
+    "FR": 6
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 40065,
+   "ips": 6,
+   "cn_peers": [
+    "163",
+    "CMI",
+    "CN2",
+    "CTGNet"
+   ],
+   "holder": "CNSERVERS - CNSERVERS LLC",
+   "countries": {
+    "US": 6
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 40994,
+   "ips": 6,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "Alwyzon Hohl IT e.U.",
+   "countries": {
+    "AT": 6
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 4760,
+   "ips": 5,
+   "cn_peers": [
+    "CMI"
+   ],
+   "holder": "HKTIMS-AP - HKT Limited",
+   "countries": {
+    "HK": 5
+   },
+   "near": {
+    "HK": 5
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 48314,
+   "ips": 5,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "IP-PROJECTS Michael Sebastian Schinzel trading as IP-Projects GmbH & Co. KG",
+   "countries": {
+    "DE": 5
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 60068,
+   "ips": 5,
+   "cn_peers": [
+    "163",
+    "CMI2",
+    "CTGNet"
+   ],
+   "holder": "CDN77 Datacamp Limited",
+   "countries": {
+    "CZ": 2,
+    "PL": 1,
+    "JP": 1,
+    "SG": 1
+   },
+   "near": {
+    "JP": 1,
+    "SG": 1
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 62240,
+   "ips": 5,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "Clouvider Clouvider Limited",
+   "countries": {
+    "GB": 3,
+    "US": 2
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 24482,
+   "ips": 4,
+   "cn_peers": [
+    "CMI",
+    "CMI2",
+    "CN2",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "SGGS-AS-AP - SG.GS",
+   "countries": {
+    "SG": 4
+   },
+   "near": {
+    "SG": 4
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 42708,
+   "ips": 4,
+   "cn_peers": [
+    "163",
+    "169",
+    "CMI",
+    "CTGNet"
+   ],
+   "holder": "GLESYS Glesys Sweden AB",
+   "countries": {
+    "SE": 4
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 47447,
+   "ips": 4,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "TTM 23M GmbH",
+   "countries": {
+    "DE": 4
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 8849,
+   "ips": 3,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "MELBICOM-EU-AS Melbikomas UAB",
+   "countries": {
+    "AE": 1,
+    "NG": 1,
+    "IN": 1
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 17676,
+   "ips": 3,
+   "cn_peers": [
+    "163",
+    "169",
+    "CMI"
+   ],
+   "holder": "GIGAINFRA - SoftBank Corp.",
+   "countries": {
+    "JP": 3
+   },
+   "near": {
+    "JP": 3
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 24961,
+   "ips": 3,
+   "cn_peers": [
+    "163",
+    "CMI",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "MYLOC-AS WIIT AG",
+   "countries": {
+    "DE": 3
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 29066,
+   "ips": 3,
+   "cn_peers": [
+    "CMI"
+   ],
+   "holder": "VELIANET-AS velia.net Internetdienste GmbH",
+   "countries": {
+    "FR": 3
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 37963,
+   "ips": 3,
+   "cn_peers": [
+    "169",
+    "CM"
+   ],
+   "holder": "ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",
+   "countries": {
+    "CN": 3
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 44901,
+   "ips": 3,
+   "cn_peers": [
+    "CMI",
+    "CMI2",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "belcloud Belcloud LTD",
+   "countries": {
+    "BG": 3
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 47147,
+   "ips": 3,
+   "cn_peers": [
+    "CMI",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "AS-ANX Anexia Cloud Solutions GmbH",
+   "countries": {
+    "DE": 3
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 49581,
+   "ips": 3,
+   "cn_peers": [
+    "CTGNet"
+   ],
+   "holder": "TUBE-HOSTING Ferdinand Zink trading as Tube-Hosting",
+   "countries": {
+    "NL": 3
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 50673,
+   "ips": 3,
+   "cn_peers": [
+    "CMI2",
+    "CTGNet",
+    "CUG"
+   ],
+   "holder": "Serverius-as Serverius Holding B.V.",
+   "countries": {
+    "NL": 3
+   },
+   "near": {},
+   "has_cn_peer": true
+  },
+  {
+   "asn": 63199,
+   "ips": 3,
+   "cn_peers": [
+    "CMI"
+   ],
+   "holder": "CDSC-AS1 - CDS Global Cloud Co., Ltd",
+   "countries": {
+    "SG": 3
+   },
+   "near": {
+    "SG": 3
+   },
+   "has_cn_peer": true
+  },
+  {
+   "asn": 210644,
+   "ips": 419,
+   "cn_peers": [],
+   "holder": "AEZA-AS AEZA GROUP LLC",
+   "countries": {
+    "DE": 215,
+    "FI": 144,
+    "NL": 31,
+    "FR": 17,
+    "SE": 11,
+    "PL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 56971,
+   "ips": 210,
+   "cn_peers": [],
+   "holder": "AS56971 CGI GLOBAL LIMITED",
+   "countries": {
+    "LV": 109,
+    "FR": 47,
+    "NL": 32,
+    "US": 19,
+    "HK": 3
+   },
+   "near": {
+    "HK": 3
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 197540,
+   "ips": 181,
+   "cn_peers": [],
+   "holder": "netcup-AS netcup GmbH",
+   "countries": {
+    "DE": 151,
+    "AT": 23,
+    "NL": 7
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 9123,
+   "ips": 169,
+   "cn_peers": [],
+   "holder": "TimeWeb-AS JSC \"TIMEWEB\"",
+   "countries": {
+    "NL": 140,
+    "DE": 18,
+    "KZ": 7,
+    "RU": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 213877,
+   "ips": 144,
+   "cn_peers": [],
+   "holder": "U1DS-AS U1 DIGITAL SERVICES LTD",
+   "countries": {
+    "DE": 82,
+    "NL": 39,
+    "FI": 23
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 36352,
+   "ips": 122,
+   "cn_peers": [],
+   "holder": "AS-COLOCROSSING - HostPapa",
+   "countries": {
+    "US": 117,
+    "CA": 2,
+    "IE": 2,
+    "NL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 216071,
+   "ips": 113,
+   "cn_peers": [],
+   "holder": "VDSINA SERVERS TECH FZCO",
+   "countries": {
+    "NL": 113
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 51167,
+   "ips": 104,
+   "cn_peers": [],
+   "holder": "CONTABO Contabo GmbH",
+   "countries": {
+    "FR": 101,
+    "GB": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 42532,
+   "ips": 98,
+   "cn_peers": [],
+   "holder": "VEESP-LV-AS SIA VEESP",
+   "countries": {
+    "LV": 62,
+    "NL": 24,
+    "SE": 12
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 57043,
+   "ips": 91,
+   "cn_peers": [],
+   "holder": "HOSTKEY-AS HOSTKEY B.V.",
+   "countries": {
+    "NL": 38,
+    "FI": 26,
+    "DE": 9,
+    "FR": 5,
+    "GB": 3,
+    "ES": 2,
+    "CH": 2,
+    "PL": 2,
+    "TR": 2,
+    "IT": 1,
+    "IS": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 26383,
+   "ips": 82,
+   "cn_peers": [],
+   "holder": "ASNET - Baxet Group Inc.",
+   "countries": {
+    "NL": 20,
+    "DE": 10,
+    "FI": 8,
+    "LV": 7,
+    "US": 5,
+    "PL": 5,
+    "SG": 5,
+    "GB": 3,
+    "IT": 3,
+    "SE": 3,
+    "RO": 3,
+    "LT": 3,
+    "JP": 2,
+    "ES": 1,
+    "FR": 1,
+    "BE": 1,
+    "CH": 1,
+    "TR": 1
+   },
+   "near": {
+    "JP": 2,
+    "SG": 5
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 207569,
+   "ips": 75,
+   "cn_peers": [],
+   "holder": "I-SERVERS-NORTH-EU IHOR HOSTING LTD",
+   "countries": {
+    "FI": 75
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 41745,
+   "ips": 68,
+   "cn_peers": [],
+   "holder": "FORTIS-AS Ilia Baikov",
+   "countries": {
+    "NL": 19,
+    "FI": 11,
+    "FR": 9,
+    "SE": 9,
+    "PL": 7,
+    "US": 5,
+    "DE": 4,
+    "EE": 3,
+    "GB": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 44051,
+   "ips": 66,
+   "cn_peers": [],
+   "holder": "FORNEX-AS Fornex Hosting S.L.",
+   "countries": {
+    "DE": 66
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 215540,
+   "ips": 65,
+   "cn_peers": [],
+   "holder": "GCS-AS GLOBAL CONNECTIVITY SOLUTIONS LLP",
+   "countries": {
+    "NL": 18,
+    "FI": 15,
+    "PL": 10,
+    "CH": 8,
+    "DE": 5,
+    "TR": 3,
+    "US": 2,
+    "AT": 2,
+    "FR": 1,
+    "JP": 1
+   },
+   "near": {
+    "JP": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 210976,
+   "ips": 57,
+   "cn_peers": [],
+   "holder": "TWC-EU Timeweb, LLP",
+   "countries": {
+    "NL": 45,
+    "DE": 12
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 50053,
+   "ips": 56,
+   "cn_peers": [],
+   "holder": "VDSKA-AS Anton Levin",
+   "countries": {
+    "NL": 27,
+    "FI": 25,
+    "LV": 3,
+    "RU": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 207957,
+   "ips": 55,
+   "cn_peers": [],
+   "holder": "ServHost-AS SERV.HOST GROUP LTD",
+   "countries": {
+    "DE": 25,
+    "FI": 13,
+    "NL": 11,
+    "PL": 2,
+    "FR": 2,
+    "US": 1,
+    "EE": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 400992,
+   "ips": 55,
+   "cn_peers": [],
+   "holder": "ZHOUYISAT-COMMUNICATIONS - ZhouyiSat Communications",
+   "countries": {
+    "US": 29,
+    "DE": 15,
+    "ES": 11
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 216127,
+   "ips": 53,
+   "cn_peers": null,
+   "holder": "NUXT-AS NEWINFO SYSTEMS GLOBAL LLC",
+   "countries": {
+    "DE": 40,
+    "FI": 13
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 210546,
+   "ips": 47,
+   "cn_peers": [],
+   "holder": "CHSL-ONE CHSL ONE LTD",
+   "countries": {
+    "FI": 27,
+    "DE": 20
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 213887,
+   "ips": 45,
+   "cn_peers": [],
+   "holder": "WAICORE-LTD WAIcore Ltd",
+   "countries": {
+    "DE": 38,
+    "FI": 7
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 49791,
+   "ips": 43,
+   "cn_peers": [],
+   "holder": "AS-3HCLOUD Newserverlife LLC",
+   "countries": {
+    "KZ": 20,
+    "US": 15,
+    "PL": 8
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 203273,
+   "ips": 41,
+   "cn_peers": [],
+   "holder": "NetCraftersOU NetCrafters OU",
+   "countries": {
+    "PL": 14,
+    "US": 13,
+    "FI": 10,
+    "NL": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 14956,
+   "ips": 40,
+   "cn_peers": [],
+   "holder": "ROUTERHOSTING - RouterHosting LLC",
+   "countries": {
+    "US": 16,
+    "NL": 16,
+    "CH": 6,
+    "AE": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 61112,
+   "ips": 39,
+   "cn_peers": [],
+   "holder": "AkileCloud AKILE LTD",
+   "countries": {
+    "JP": 12,
+    "US": 11,
+    "HK": 10,
+    "SG": 5,
+    "DE": 1
+   },
+   "near": {
+    "JP": 12,
+    "HK": 10,
+    "SG": 5
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 216154,
+   "ips": 39,
+   "cn_peers": [],
+   "holder": "CLODO CLODO CLOUD SERVICE CO. L.L.C",
+   "countries": {
+    "NL": 39
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 209693,
+   "ips": 38,
+   "cn_peers": [],
+   "holder": "OC-NETWORK OC NETWORKS LIMITED",
+   "countries": {
+    "DE": 13,
+    "EE": 11,
+    "PL": 7,
+    "FI": 5,
+    "NL": 1,
+    "SE": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 204957,
+   "ips": 35,
+   "cn_peers": [],
+   "holder": "GREENFLOID-AS ROUTE 95 LLC",
+   "countries": {
+    "PL": 12,
+    "CZ": 8,
+    "CH": 5,
+    "RO": 4,
+    "SG": 4,
+    "US": 2
+   },
+   "near": {
+    "SG": 4
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 62212,
+   "ips": 34,
+   "cn_peers": [],
+   "holder": "EE SmartApe OU",
+   "countries": {
+    "CZ": 34
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 212336,
+   "ips": 33,
+   "cn_peers": [],
+   "holder": "BYTEVIRTLLC ByteVirt LLC",
+   "countries": {
+    "SG": 11,
+    "JP": 10,
+    "US": 9,
+    "TW": 3
+   },
+   "near": {
+    "JP": 10,
+    "TW": 3,
+    "SG": 11
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 21100,
+   "ips": 30,
+   "cn_peers": [],
+   "holder": "ITLDC-EU ROUTE 95 LLC",
+   "countries": {
+    "NL": 24,
+    "DE": 3,
+    "IT": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 44803,
+   "ips": 27,
+   "cn_peers": [],
+   "holder": "WEBDOCK-AS Webdock.io ApS",
+   "countries": {
+    "DK": 27
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 214790,
+   "ips": 27,
+   "cn_peers": [],
+   "holder": "BRAINOZA Brainoza OU",
+   "countries": {
+    "EE": 16,
+    "NL": 11
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 214602,
+   "ips": 26,
+   "cn_peers": [],
+   "holder": "DATACENTER-CLUSTER-FL-AS AI DATACENTER LIMITED",
+   "countries": {
+    "FI": 26
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 198068,
+   "ips": 25,
+   "cn_peers": [],
+   "holder": "PAGM-AS CLOUD.DOG OU",
+   "countries": {
+    "EE": 25
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 214996,
+   "ips": 25,
+   "cn_peers": [],
+   "holder": "netcup netcup GmbH",
+   "countries": {
+    "US": 24,
+    "SG": 1
+   },
+   "near": {
+    "SG": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 215590,
+   "ips": 25,
+   "cn_peers": [],
+   "holder": "XORA-AS DpkgSoft International Limited",
+   "countries": {
+    "DE": 14,
+    "FI": 8,
+    "NL": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 206134,
+   "ips": 24,
+   "cn_peers": [],
+   "holder": "NEKO-AS NEKOBYTE INTERNATIONAL LIMITED",
+   "countries": {
+    "DE": 14,
+    "FI": 10
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 51247,
+   "ips": 22,
+   "cn_peers": [],
+   "holder": "serveriotechnologijos-AS SkyCore Technologies L.L.C-FZ",
+   "countries": {
+    "NL": 22
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 63473,
+   "ips": 22,
+   "cn_peers": [],
+   "holder": "HOSTHATCH - HostHatch, LLC",
+   "countries": {
+    "NL": 6,
+    "SE": 6,
+    "CH": 3,
+    "US": 2,
+    "GB": 1,
+    "AT": 1,
+    "JP": 1,
+    "HK": 1,
+    "SG": 1
+   },
+   "near": {
+    "JP": 1,
+    "HK": 1,
+    "SG": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 211381,
+   "ips": 22,
+   "cn_peers": [],
+   "holder": "PODAON Podaon SIA",
+   "countries": {
+    "NL": 18,
+    "DE": 3,
+    "US": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 203380,
+   "ips": 21,
+   "cn_peers": [],
+   "holder": "DAInternationalGroup DA International Group Ltd.",
+   "countries": {
+    "BG": 13,
+    "DE": 8
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 207728,
+   "ips": 20,
+   "cn_peers": [],
+   "holder": "Virterion EUROHOSTER Ltd.",
+   "countries": {
+    "NL": 20
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 216129,
+   "ips": 20,
+   "cn_peers": [],
+   "holder": "GuardNetwork-AS SEBEK sp. z o.o",
+   "countries": {
+    "DE": 13,
+    "SE": 3,
+    "PL": 2,
+    "LV": 1,
+    "BG": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 141995,
+   "ips": 19,
+   "cn_peers": [],
+   "holder": "CAPL-AS-AP - Contabo Asia Private Limited",
+   "countries": {
+    "SG": 9,
+    "JP": 6,
+    "AU": 3,
+    "IN": 1
+   },
+   "near": {
+    "JP": 6,
+    "SG": 9
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 54290,
+   "ips": 17,
+   "cn_peers": [],
+   "holder": "HOSTWINDS - Hostwinds LLC.",
+   "countries": {
+    "US": 15,
+    "NL": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 59729,
+   "ips": 17,
+   "cn_peers": [],
+   "holder": "ITL-BG ROUTE 95 LLC",
+   "countries": {
+    "BG": 17
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 200566,
+   "ips": 17,
+   "cn_peers": [],
+   "holder": "ANARCHY-LAB ANARCHY LAB S.R.L.",
+   "countries": {
+    "NL": 17
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 215730,
+   "ips": 17,
+   "cn_peers": [],
+   "holder": "H2NEXUS-AS H2NEXUS CLOUD SERVICES - FZCO",
+   "countries": {
+    "DE": 13,
+    "FI": 3,
+    "PL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 47583,
+   "ips": 16,
+   "cn_peers": [],
+   "holder": "AS-HOSTINGER Hostinger Operations UAB",
+   "countries": {
+    "DE": 5,
+    "MY": 5,
+    "LT": 4,
+    "US": 1,
+    "IN": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 215365,
+   "ips": 16,
+   "cn_peers": [],
+   "holder": "Threatoff Tom Gewiese",
+   "countries": {
+    "DE": 14,
+    "NL": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 28753,
+   "ips": 15,
+   "cn_peers": [],
+   "holder": "LEASEWEB-DE-FRA-10 Leaseweb Deutschland GmbH",
+   "countries": {
+    "DE": 15
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 30823,
+   "ips": 15,
+   "cn_peers": [],
+   "holder": "AUROLOGIC aurologic GmbH",
+   "countries": {
+    "DE": 15
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 50979,
+   "ips": 15,
+   "cn_peers": [],
+   "holder": "R95-LV ROUTE 95 LLC",
+   "countries": {
+    "LV": 15
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 200740,
+   "ips": 15,
+   "cn_peers": [],
+   "holder": "FIRST-SERVER-EU-AS FIRST SERVER, SOCIEDAD LIMITADA",
+   "countries": {
+    "NL": 12,
+    "SG": 2,
+    "BG": 1
+   },
+   "near": {
+    "SG": 2
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 57169,
+   "ips": 14,
+   "cn_peers": [],
+   "holder": "EDIS-AS-EU EDIS GmbH",
+   "countries": {
+    "NL": 5,
+    "AT": 2,
+    "US": 1,
+    "BE": 1,
+    "BG": 1,
+    "LT": 1,
+    "RU": 1,
+    "CY": 1,
+    "LV": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 212552,
+   "ips": 14,
+   "cn_peers": [],
+   "holder": "BitCommand BitCommand LLC",
+   "countries": {
+    "DE": 10,
+    "NL": 2,
+    "SE": 1,
+    "BG": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 59711,
+   "ips": 13,
+   "cn_peers": [],
+   "holder": "HZ-EU-AS HZ Hosting Ltd",
+   "countries": {
+    "FR": 5,
+    "EE": 3,
+    "PL": 2,
+    "DE": 1,
+    "NL": 1,
+    "SE": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 214716,
+   "ips": 13,
+   "cn_peers": [],
+   "holder": "WEYRO WEYRO LTD",
+   "countries": {
+    "NL": 13
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 215439,
+   "ips": 13,
+   "cn_peers": [],
+   "holder": "PLAY2GO-NET PLAY2GO INTERNATIONAL LIMITED",
+   "countries": {
+    "DE": 5,
+    "NL": 4,
+    "SE": 2,
+    "FI": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 7393,
+   "ips": 12,
+   "cn_peers": [],
+   "holder": "CYBERCON - CYBERCON, INC.",
+   "countries": {
+    "US": 12
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 200651,
+   "ips": 12,
+   "cn_peers": [],
+   "holder": "FlokiNET FlokiNET ehf",
+   "countries": {
+    "FI": 5,
+    "RO": 3,
+    "NL": 2,
+    "IS": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 212706,
+   "ips": 12,
+   "cn_peers": [],
+   "holder": "LIVI-HOSTING-AS LIVI HOSTING LTD",
+   "countries": {
+    "FI": 6,
+    "NL": 4,
+    "GB": 1,
+    "DE": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 34702,
+   "ips": 11,
+   "cn_peers": [],
+   "holder": "WAVECOM-AS Aktsiaselts WaveCom",
+   "countries": {
+    "EE": 11
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 44382,
+   "ips": 11,
+   "cn_peers": [],
+   "holder": "WhiteLabel Fiba Cloud Operation Company, LLC",
+   "countries": {
+    "TR": 11
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 62005,
+   "ips": 11,
+   "cn_peers": [],
+   "holder": "BV-EU-AS BlueVPS OU",
+   "countries": {
+    "EE": 3,
+    "NL": 2,
+    "IL": 2,
+    "ES": 1,
+    "PL": 1,
+    "IT": 1,
+    "SG": 1
+   },
+   "near": {
+    "SG": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 63150,
+   "ips": 11,
+   "cn_peers": [],
+   "holder": "BAGE - BAGE CLOUD LLC",
+   "countries": {
+    "US": 4,
+    "DE": 3,
+    "HK": 2,
+    "GB": 1,
+    "SG": 1
+   },
+   "near": {
+    "HK": 2,
+    "SG": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 211273,
+   "ips": 11,
+   "cn_peers": [],
+   "holder": "csoft Cloud Software - FZCO",
+   "countries": {
+    "US": 5,
+    "FR": 2,
+    "LV": 2,
+    "NL": 1,
+    "HK": 1
+   },
+   "near": {
+    "HK": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 212238,
+   "ips": 11,
+   "cn_peers": [],
+   "holder": "CDNEXT Datacamp Limited",
+   "countries": {
+    "DE": 5,
+    "GB": 2,
+    "CH": 2,
+    "TR": 1,
+    "SG": 1
+   },
+   "near": {
+    "SG": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 11878,
+   "ips": 10,
+   "cn_peers": [],
+   "holder": "TZULO - tzulo, inc.",
+   "countries": {
+    "US": 10
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 25198,
+   "ips": 10,
+   "cn_peers": [],
+   "holder": "ZetServers INTERKVM HOST SRL",
+   "countries": {
+    "RO": 7,
+    "NL": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 40021,
+   "ips": 10,
+   "cn_peers": [],
+   "holder": "CONTABO-40021 - Contabo Inc.",
+   "countries": {
+    "US": 10
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 51395,
+   "ips": 10,
+   "cn_peers": [],
+   "holder": "AS-SOFTPLUS Datasource AG",
+   "countries": {
+    "CH": 10
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 56594,
+   "ips": 10,
+   "cn_peers": [],
+   "holder": "cb-byo-ip CGI GLOBAL LIMITED",
+   "countries": {
+    "NL": 5,
+    "LV": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 58061,
+   "ips": 10,
+   "cn_peers": [],
+   "holder": "SCALAXY-AS Scalaxy B.V.",
+   "countries": {
+    "NL": 5,
+    "KZ": 3,
+    "DE": 1,
+    "TR": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 205431,
+   "ips": 10,
+   "cn_peers": [],
+   "holder": "HostLab HostLab LLC",
+   "countries": {
+    "KZ": 10
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 60404,
+   "ips": 9,
+   "cn_peers": [],
+   "holder": "Liteserver The Infrastructure Group B.V.",
+   "countries": {
+    "NL": 9
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 149020,
+   "ips": 9,
+   "cn_peers": [],
+   "holder": "WEBHORIZON-AS-AP - WebHorizon Internet Services",
+   "countries": {
+    "NL": 3,
+    "SG": 3,
+    "NO": 1,
+    "JP": 1,
+    "IN": 1
+   },
+   "near": {
+    "SG": 3,
+    "JP": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 199144,
+   "ips": 9,
+   "cn_peers": [],
+   "holder": "HEXCORECLOUD-AS HexCore cloud s.r.o.",
+   "countries": {
+    "EE": 9
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 213535,
+   "ips": 9,
+   "cn_peers": [],
+   "holder": "YOTTASRC YottaSrc",
+   "countries": {
+    "DE": 5,
+    "FR": 2,
+    "US": 1,
+    "NL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 215859,
+   "ips": 9,
+   "cn_peers": [],
+   "holder": "HETZNER-CLOUD4-AS Hetzner Online GmbH",
+   "countries": {
+    "SG": 9
+   },
+   "near": {
+    "SG": 9
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 216475,
+   "ips": 9,
+   "cn_peers": [],
+   "holder": "nktelecom NKtelecom INC",
+   "countries": {
+    "NL": 7,
+    "US": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 396982,
+   "ips": 9,
+   "cn_peers": [],
+   "holder": "GOOGLE-CLOUD-PLATFORM - Google LLC",
+   "countries": {
+    "US": 4,
+    "ES": 2,
+    "BE": 1,
+    "GB": 1,
+    "HK": 1
+   },
+   "near": {
+    "HK": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 16003,
+   "ips": 8,
+   "cn_peers": [],
+   "holder": "FORNEX-NL-AS Fornex Hosting S.L.",
+   "countries": {
+    "NL": 8
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 18779,
+   "ips": 8,
+   "cn_peers": [],
+   "holder": "EGIHOSTING - EGIHosting",
+   "countries": {
+    "US": 8
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 39798,
+   "ips": 8,
+   "cn_peers": [],
+   "holder": "MivoCloud MivoCloud SRL",
+   "countries": {
+    "MD": 3,
+    "DE": 2,
+    "RO": 2,
+    "FR": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 59253,
+   "ips": 8,
+   "cn_peers": [],
+   "holder": "LEASEWEB-APAC-SIN-11 - LEASEWEB SINGAPORE PTE. LTD.",
+   "countries": {
+    "SG": 8
+   },
+   "near": {
+    "SG": 8
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 60117,
+   "ips": 8,
+   "cn_peers": [],
+   "holder": "HS Host Sailor Ltd",
+   "countries": {
+    "NL": 8
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 210429,
+   "ips": 8,
+   "cn_peers": [],
+   "holder": "HIZAKURA-NL Hizakura B.V.",
+   "countries": {
+    "NL": 8
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 210734,
+   "ips": 8,
+   "cn_peers": [],
+   "holder": "IPHOSTER IPHOSTER OU",
+   "countries": {
+    "FR": 6,
+    "DE": 1,
+    "PL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 213459,
+   "ips": 8,
+   "cn_peers": [],
+   "holder": "SNOWD Snowd Security OU",
+   "countries": {
+    "PL": 4,
+    "FI": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 216139,
+   "ips": 8,
+   "cn_peers": [],
+   "holder": "IRONHOST Iron Hosting Centre LTD",
+   "countries": {
+    "NL": 6,
+    "CZ": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 395839,
+   "ips": 8,
+   "cn_peers": [],
+   "holder": "HOSTKEY-USA - HOSTKEY",
+   "countries": {
+    "US": 8
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 7489,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "HOSTUS-GLOBAL-AS - HostUS",
+   "countries": {
+    "US": 6,
+    "NL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 30633,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "LEASEWEB-USA-WDC - Leaseweb USA, Inc.",
+   "countries": {
+    "US": 7
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 31034,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "ARUBA-ASN Aruba S.p.A.",
+   "countries": {
+    "IT": 7
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 43641,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "Sollutium-NL SOLLUTIUM EU Sp z.o.o.",
+   "countries": {
+    "NL": 7
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 48716,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "PSKZ-ALA PS Internet Company LLP",
+   "countries": {
+    "KZ": 7
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 58087,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "FlorianKolb Florian Kolb",
+   "countries": {
+    "DE": 7
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 58791,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "GMO-I-R2 - GMO Internet, Inc.",
+   "countries": {
+    "JP": 7
+   },
+   "near": {
+    "JP": 7
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 197574,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "EXPRESSHOST ExpressHost Ltd",
+   "countries": {
+    "NL": 5,
+    "DE": 1,
+    "PL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 202662,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "AS-Hytron Hytron Network Services Limited",
+   "countries": {
+    "HK": 7
+   },
+   "near": {
+    "HK": 7
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 205090,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "FIRST-SERVER-EUROPE AI DATACENTER LIMITED",
+   "countries": {
+    "RU": 7
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 207513,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "HOSTOFF LLC \"HOSTOFF CSL\"",
+   "countries": {
+    "PL": 4,
+    "NL": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 210895,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "podaon-pl-1 Podaon SIA",
+   "countries": {
+    "PL": 7
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 216024,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "KVMKA-COM ALEKSEI FEDOROV PR KRUSEVAC",
+   "countries": {
+    "NL": 3,
+    "DE": 2,
+    "FI": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 218230,
+   "ips": 7,
+   "cn_peers": [],
+   "holder": "AIDC-AS AI DATACENTER LIMITED",
+   "countries": {
+    "DE": 7
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 8254,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "ROUTE95 ROUTE 95 LLC",
+   "countries": {
+    "GR": 6
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 18450,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "WEBNX - WebNX, Inc.",
+   "countries": {
+    "US": 6
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 44486,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "SYNLINQ Oliver Horscht trading as \"SYNLINQ\"",
+   "countries": {
+    "DE": 6
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 48207,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "GLBBULUTTEKNOLOJISI-AS GLB Bulut Teknolojisi Limited Sirketi",
+   "countries": {
+    "DE": 4,
+    "CH": 1,
+    "TR": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 51659,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "ASBAXET LLC Baxet",
+   "countries": {
+    "RU": 6
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 58212,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "DATAFOREST dataforest GmbH",
+   "countries": {
+    "DE": 6
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 60781,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "LEASEWEB-NL-AMS-01 LeaseWeb Netherlands B.V.",
+   "countries": {
+    "NL": 6
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 61272,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "IST-AS UAB Bacloud",
+   "countries": {
+    "LT": 5,
+    "NL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 198037,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "SPACECORE SPACECORE SOLUTION LTD",
+   "countries": {
+    "NL": 4,
+    "DE": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 203446,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "AS203446 SMARTNET Germany GmbH",
+   "countries": {
+    "DE": 6
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 209641,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "I-SERVERS-EAST IHOR HOSTING LTD",
+   "countries": {
+    "RU": 6
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 215670,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "?",
+   "countries": {
+    "KZ": 6
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 401615,
+   "ips": 6,
+   "cn_peers": [],
+   "holder": "ACCK-LTD - ACCK LLC",
+   "countries": {
+    "JP": 5,
+    "HK": 1
+   },
+   "near": {
+    "JP": 5,
+    "HK": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 906,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "DMIT - DMIT Cloud Services",
+   "countries": {
+    "US": 4,
+    "JP": 1
+   },
+   "near": {
+    "JP": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 967,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "VMISS-CA - VMISS Inc.",
+   "countries": {
+    "HK": 5
+   },
+   "near": {
+    "HK": 5
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 7203,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "LEASEWEB-USA-SFO - Leaseweb USA, Inc.",
+   "countries": {
+    "US": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 9370,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "SAKURA-B - SAKURA Internet Inc.",
+   "countries": {
+    "JP": 5
+   },
+   "near": {
+    "JP": 5
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 24806,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "INTERNET-CZ INTERNET CZ, a.s.",
+   "countries": {
+    "CZ": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 41436,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "CloudWebManage-EU Kamatera Inc",
+   "countries": {
+    "NL": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 42960,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "VH-GLOBAL - VH Global Limited",
+   "countries": {
+    "HK": 5
+   },
+   "near": {
+    "HK": 5
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 47890,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "UNMANAGED-DEDICATED-SERVERS UNMANAGED LTD",
+   "countries": {
+    "RO": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 51765,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "CREANOVA-AS Oy Crea Nova Hosting Solution Ltd",
+   "countries": {
+    "FI": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 53667,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "PONYNET - FranTech Solutions",
+   "countries": {
+    "US": 4,
+    "CH": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 53724,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "EVM - EXTRAVM LLC",
+   "countries": {
+    "US": 2,
+    "JP": 2,
+    "NL": 1
+   },
+   "near": {
+    "JP": 2
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 57717,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "FBX-AS FiberXpress BV",
+   "countries": {
+    "NL": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 198178,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "INC-PARTNERS-365 365.partners INC",
+   "countries": {
+    "NL": 2,
+    "FR": 2,
+    "DE": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 199058,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "SERVAONE SERVA ONE LTD",
+   "countries": {
+    "NL": 4,
+    "PL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 199133,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "NyaEU Yanislav Basiuk",
+   "countries": {
+    "SE": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 202448,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "mvps MVPS LTD",
+   "countries": {
+    "NL": 3,
+    "GB": 1,
+    "DE": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 203090,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "BitsFlowCloud BITSFLOWCLOUD LTD",
+   "countries": {
+    "JP": 3,
+    "US": 1,
+    "GB": 1
+   },
+   "near": {
+    "JP": 3
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 206216,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "ADVIN-AS Advin Services LLC",
+   "countries": {
+    "DE": 4,
+    "US": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 213230,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "HETZNER-CLOUD2-AS Hetzner Online GmbH",
+   "countries": {
+    "US": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 213468,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "tietokettu HD-decor Oy",
+   "countries": {
+    "FI": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 213495,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "SERVITRO-LTD Cyvra LLC",
+   "countries": {
+    "DE": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 213520,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "SENKO-AS Senko Digital LLC",
+   "countries": {
+    "DE": 4,
+    "FI": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 213529,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "SCULK-AS Sculk Ltd.",
+   "countries": {
+    "DE": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 214036,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "ULTAHOST-AS Ultahost, Inc.",
+   "countries": {
+    "DE": 3,
+    "NL": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 214481,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "wczapkowicz-as Wojciech Czapkowicz",
+   "countries": {
+    "NL": 3,
+    "PL": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 214798,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "VPS1 Digital City FZE",
+   "countries": {
+    "NL": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 402681,
+   "ips": 5,
+   "cn_peers": [],
+   "holder": "AYIT-INTERNET - AYIT",
+   "countries": {
+    "US": 5
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 3215,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "AS3215 Orange S.A.",
+   "countries": {
+    "FR": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 3842,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "RAMNODE - InMotion Hosting, Inc.",
+   "countries": {
+    "US": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 14576,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "HOSTING-SOLUTIONS - Hosting Solution Ltd.",
+   "countries": {
+    "NL": 3,
+    "US": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 20857,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "TRANSIP-AS Signet B.V.",
+   "countries": {
+    "NL": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 22781,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "STRTEC - Strong Technology, LLC.",
+   "countries": {
+    "US": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 36007,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "KAMATERA - Kamatera, Inc.",
+   "countries": {
+    "IT": 2,
+    "US": 1,
+    "SE": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 46475,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "LIMESTONENETWORKS - Limestone Networks, Inc.",
+   "countries": {
+    "DE": 3,
+    "US": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 48729,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "Serverking-AS ServerKing B.V.",
+   "countries": {
+    "NL": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 56309,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "SIAMDATA-TH - Siamdata Communication Co.,Ltd.",
+   "countries": {
+    "TH": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 61053,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "VPSNET-AS UAB ESNET",
+   "countries": {
+    "LT": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 62068,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "SpectraIP SpectraIP B.V.",
+   "countries": {
+    "NL": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 134677,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "IDC-AS-AP - Dromatics Systems Pte Ltd",
+   "countries": {
+    "JP": 2,
+    "US": 1,
+    "SG": 1
+   },
+   "near": {
+    "JP": 2,
+    "SG": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 149042,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "SITCL-AS-AP - Silicon Cloud Global (US)",
+   "countries": {
+    "US": 2,
+    "JP": 2
+   },
+   "near": {
+    "JP": 2
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 150452,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "LANDUPS-AS-AP - LANDUPS LIMITED",
+   "countries": {
+    "HK": 4
+   },
+   "near": {
+    "HK": 4
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 153914,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "IRINN-NETRANEX-AS-IN - NETRANEX TECHNOLOGIES (INDIA) PRIVATE LIMITED",
+   "countries": {
+    "IN": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 154177,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "LIGHT4-AS-AP - LIGHT NODE LIMITED",
+   "countries": {
+    "TR": 1,
+    "EG": 1,
+    "KR": 1,
+    "SA": 1
+   },
+   "near": {
+    "KR": 1
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 198983,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "TornadoDatacenter Joseph Hofmann trading as 'Tornado Datacenter GmbH & Co. KG'",
+   "countries": {
+    "GB": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 205007,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "ESERVER-RS Maxim Azarov trading as eServer",
+   "countries": {
+    "RS": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 209604,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "ZENIX ZENIX VERI MERKEZLERI HIZMETLERI VE LIMITED SIRKETI",
+   "countries": {
+    "TR": 3,
+    "DE": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 210083,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "Privex Privex Inc.",
+   "countries": {
+    "NL": 2,
+    "SE": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 214159,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "CHERRYSERVERS5-AS UAB \"Cherry Servers\"",
+   "countries": {
+    "SE": 4
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 214677,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "DeluxHost Matteo Martelloni trading as DELUXHOST",
+   "countries": {
+    "NL": 3,
+    "DE": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 215305,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "retzor-as Mastersoft S.R.L.",
+   "countries": {
+    "NL": 2,
+    "CZ": 2
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 218731,
+   "ips": 4,
+   "cn_peers": [],
+   "holder": "Andris-Jakovlevs Andris Jakovlevs",
+   "countries": {
+    "DE": 3,
+    "NL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 976,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "CORENET - CoreNET Inc.",
+   "countries": {
+    "US": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 8648,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "ONE-NETWORK dogado GmbH",
+   "countries": {
+    "DE": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 12586,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "ASGHOSTNET GHOSTnet GmbH",
+   "countries": {
+    "DE": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 19318,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "IS-AS-1 - Interserver, Inc",
+   "countries": {
+    "US": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 20860,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "IOMART-AS IOMART CLOUD SERVICES LIMITED",
+   "countries": {
+    "GB": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 34534,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "BULLIONET FBW NETWORKS SAS",
+   "countries": {
+    "FR": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 35042,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "Layer7-Networks-DE Layer7 Networks GmbH",
+   "countries": {
+    "DE": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 39287,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "materialism Materialism s.r.l.",
+   "countries": {
+    "SE": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 39318,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "PSKZ-AST PS Internet Company LLP",
+   "countries": {
+    "KZ": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 40676,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "AS40676 - Psychz Networks",
+   "countries": {
+    "US": 2,
+    "NL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 44620,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "NETLEN Netlen Internet Hizmetleri Ltd. Sti.",
+   "countries": {
+    "TR": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 48988,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "KZ-MSS Modern Server Solutions LLP",
+   "countries": {
+    "KZ": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 51847,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "NEAROUTE Nearoute Limited",
+   "countries": {
+    "JP": 3
+   },
+   "near": {
+    "JP": 3
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 51852,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "PLI-AS Private Layer INC",
+   "countries": {
+    "CH": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 57568,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "TR_Arvancloud ARVANCLOUD GLOBAL TECHNOLOGIES L.L.C",
+   "countries": {
+    "DE": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 60485,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "AS-60485 Angelnet Limited",
+   "countries": {
+    "SE": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 136258,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "ONEPROVIDER-AS - BrainStorm Network, Inc",
+   "countries": {
+    "PL": 1,
+    "SE": 1,
+    "AE": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 142036,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "HOSTEONS-AS-AP - Hosteons Pte. Ltd.",
+   "countries": {
+    "US": 2,
+    "DE": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 196709,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "GNC-ALFA GNC-Alfa CJSC",
+   "countries": {
+    "AM": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 197283,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "PowerRDP-Network-AS PowerRDP Network LTD",
+   "countries": {
+    "PL": 2,
+    "DE": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 200223,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "ETHERON 64IP B.V.",
+   "countries": {
+    "NL": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 201279,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "Aulor Loginov Vladislav",
+   "countries": {
+    "DE": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 201814,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "Mevspace MEVSPACE sp. z o.o.",
+   "countries": {
+    "PL": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 204071,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "AS-DEBEE DEBEE NETWORK LIMITED",
+   "countries": {
+    "HK": 3
+   },
+   "near": {
+    "HK": 3
+   },
+   "has_cn_peer": false
+  },
+  {
+   "asn": 204548,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "CLOUDWEBMANAGE-IL-FR Kamatera Inc",
+   "countries": {
+    "DE": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 204601,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "PODAON NovoServe B.V.",
+   "countries": {
+    "NL": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 208795,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "YANDEXCLOUDKZ \"Cloud Services Kazakhstan\" LLP",
+   "countries": {
+    "KZ": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 208951,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "AS-ITGLOBALCOM ITGLOBAL.COM NL B.V.",
+   "countries": {
+    "CA": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 209874,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "TECHTIDE Tech Tide Portugal Unipessoal LDA",
+   "countries": {
+    "DE": 2,
+    "NL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 210329,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "CloudWebManage-UK-1 Kamatera Inc",
+   "countries": {
+    "GB": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 212477,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "ROYALE-AS RoyaleHosting BV",
+   "countries": {
+    "NL": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 214640,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "HOSTUP Hostup AB",
+   "countries": {
+    "SE": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 215703,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "FREAKHOSTING FREAKHOSTING LTD",
+   "countries": {
+    "DE": 2,
+    "PL": 1
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 216300,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "AbkhazMedia-As Closed Joint Stock Company \"AbkhazMedia\"",
+   "countries": {
+    "FI": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  },
+  {
+   "asn": 399646,
+   "ips": 3,
+   "cn_peers": [],
+   "holder": "DARTNODE - Snaju Development",
+   "countries": {
+    "US": 3
+   },
+   "near": {},
+   "has_cn_peer": false
+  }
+ ]
+}

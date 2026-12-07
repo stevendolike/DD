@@ -21,7 +21,8 @@
 | `split_json.py` | 主程式：all.json → 按國家/組織/port 拆分（Actions 自動跑） |
 | `update_readme.py` | 生成 README（Actions 自動跑） |
 | `validate.py` | 驗證下載嘅 all_new.json 有效性（Actions 自動跑） |
-| `asns.py` | **優選 ASN 清單**（中國優化線路，想調整改呢個） |
+| `asns.py` | **優選 ASN 清單**（ASN 篩選：直 peer 中國骨幹 + 鄰近地區；想調整改呢個） |
+| `audit_asn.py` | 工具：以 RIPEstat 審計全部 ASN 的中國骨幹 peer，輸出 `asn_report.json` |
 | `residential.py` | **家庭寬帶 ISP 關鍵字**（想調整改呢個） |
 | `reclassify_asn.py` | 工具：數據源失效時用 RIPEstat 重建優選 ASN |
 | `classify_residential.py` | 工具：重新生成家庭寬帶分類 |
@@ -42,7 +43,7 @@
 | 🔒 Port 2087 純 IP | 493 | [國家列表](regions_json_2087/README.md) |
 | 🔒 Port 2096 純 IP | 479 | [國家列表](regions_json_2096/README.md) |
 | 🔒 Port 8443 純 IP | 2,202 | [國家列表](regions_json_8443/README.md) |
-| ⭐ 優選 ASN | 28 | [列表](regions_json_preferred_asn/README.md) · [整合全部（ip:port#國家）](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/_all.txt) · [443 目錄](regions_json_preferred_asn_443/README.md) |
+| ⭐ 優選 ASN | 590 | [列表](regions_json_preferred_asn/README.md) · [整合全部（ip:port#國家）](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/_all.txt) · [443 目錄](regions_json_preferred_asn_443/README.md) |
 | 🏠 家庭寬帶 | 67 | [列表](regions_json_residential/README.md) · [整合全部（ip:port#國家）](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/_all.txt) · [443 目錄](regions_json_residential_443/README.md) |
 | 🌐 ClientIP 為 IPv4 | 2,398 | [國家列表](regions_json_clientip_v4/README.md) |
 
@@ -70,4 +71,4 @@ Fork 之後 repo 內置 [Upstream Sync](.github/workflows/upstream-sync.yml)：�
 如果 GitHub 因 workflow 變更暫停自動更新，手動 Run 一次即可。
 
 ---
-*最後更新：2026-12-07 03:07 UTC*
+*最後更新：2026-12-07 06:08 UTC*

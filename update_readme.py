@@ -23,13 +23,17 @@ SYSTEM_FILES = ("_all.txt", "_all_443.txt")
 
 def build_asn_include_md():
     """優選 ASN「納入清單」：ASN + 分類 + 說明（跟 asns.py）"""
-    order = ["骨幹", "CN2 GIA 機房", "香港直連", "中國雲廠", "台灣"]
+    order = ["骨幹", "CN2 GIA 機房", "大型雲廠", "中國雲廠", "中小型", "香港直連", "台灣"]
     groups = {}
     for asn in sorted(PREFERRED_ASN):
         cat, desc = ASN_INFO.get(asn, ("其他", ""))
         groups.setdefault(cat, []).append((asn, desc))
     lines = ["## 📋 納入清單", "",
-             f"共 **{len(PREFERRED_ASN)}** 粒 ASN（改 `asns.py` 調整）", ""]
+             f"共 **{len(PREFERRED_ASN)}** 粒 ASN（改 `asns.py` 調整）", "",
+             "> 準則：ASN 直接 peer 中國骨幹（CN2 / CUII / CMI / CTGNet / CUG / 163 / 169 / CM），",
+             "> 且只計 HK / JP / SG / TW / KR / MO 節點（`PREFERRED_REGIONS`）。",
+             "> 注意：ASN 有 peer ≠ 每個 IP 都通，GFW 會逐 IP 封鎖；實際可用性仍需自行驗證。",
+             ""]
     for cat in order + [k for k in groups if k not in order]:
         items = groups.get(cat) or []
         if not items:
@@ -252,7 +256,8 @@ def write_main_readme():
 | `split_json.py` | 主程式：all.json → 按國家/組織/port 拆分（Actions 自動跑） |
 | `update_readme.py` | 生成 README（Actions 自動跑） |
 | `validate.py` | 驗證下載嘅 all_new.json 有效性（Actions 自動跑） |
-| `asns.py` | **優選 ASN 清單**（中國優化線路，想調整改呢個） |
+| `asns.py` | **優選 ASN 清單**（ASN 篩選：直 peer 中國骨幹 + 鄰近地區；想調整改呢個） |
+| `audit_asn.py` | 工具：以 RIPEstat 審計全部 ASN 的中國骨幹 peer，輸出 `asn_report.json` |
 | `residential.py` | **家庭寬帶 ISP 關鍵字**（想調整改呢個） |
 | `reclassify_asn.py` | 工具：數據源失效時用 RIPEstat 重建優選 ASN |
 | `classify_residential.py` | 工具：重新生成家庭寬帶分類 |

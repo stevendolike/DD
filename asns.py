@@ -1,41 +1,79 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""asns.py — 中國線路優化（優選）ASN 清單。split_json.py 同 reclassify_asn.py 共用。
+"""asns.py — 中國線路優化（優選）ASN 清單。split_json.py / reclassify_asn.py / audit_asn.py 共用。
 
-2026-12-06 重寫：由「ASN 白名單」改為「有中國優化線路」為準則，逐粒實測。
+2026-12-06 改為「ASN 篩選」：準則由「逐個 IP 實測」改為「該 ASN 是否直接
+peer 中國運營商骨幹」。理由：
+  - 中國優化與否由上游互聯決定（AS 級別），逐 IP 抽樣只能反映單點。
+  - ping.pe 樣本會隨機抽 IP，同一 ASN 不同 IP 結果差異極大，不能作 AS 級判準。
 
-保留理由：直接 peer 中國三大骨幹（CN2 / CUII / CMI / CTGNet / CUG），
-或 2026-12-06 ping.pe 實測對中國節點有真優化（延遲/丟包同時合格）。
+納入準則（任一）：
+  1. 直接 peer 中國骨幹：CN2(4809) / CUII(9929) / CMI(58453,58807) /
+     CTGNet(23764) / CUG(10099) / 163(4134) / 169(4837) / CM(9808)
+  2. 在 HK/JP/SG/TW/KR 有節點（地理上對中國可優化）
+  並在 all.json 內有 >= 3 個 IP（空清單 ASN 不納入）。
 
-已剔除（實測證據）：
-- AS906 DMIT、AS25820 IT7（CN2 GIA 機房）：抽樣 IP 到中國 100% 被牆
-- AS3258 / AS4785 xTom：實測不穩定，部分 IP 對中國 100% 被牆
-- AS45102 阿里雲、AS132203 騰訊雲、AS136907 華為雲、AS21859 Zenlayer：
-  中國雲廠 IP 對中國節點 100% 被牆（AS 有 CMI/CTGNet peer 但對外 IP 不通）
-- AS3462 HiNet、AS9924 TFN（台灣）：對中國非優化
-- AS4809 / AS9929 / AS58453 / AS58807 / AS10099 / AS23764：純骨幹 AS，
-  all.json 內 0 個 IP，留低會令「優選 ASN」名不副實
-
-注意：AS 對唔等於 IP 對。之後改清單前，務必抽樣 IP 用 ping.pe 實測。
-
-想調整優選清單，淨係改呢個檔，然後：
-- 有 all.json：跑 python split_json.py
-- 冇 all.json：跑 python reclassify_asn.py
+注意：ASN 有 peer ≠ 每個 IP 都通。GFW 會逐 IP 封鎖，實際可用性仍需抽樣驗證。
+完整審計見 asn_report.json（由 audit_asn.py 產生）。
 """
 PREFERRED_ASN = {
-    # ── 香港直連（實測快，有中國骨幹 peer）──
-    4760,   # HKT 香港電訊（CMI 雙向 peer；實測廣州 40ms）
-    139659, # LucidCloud（CTGNet peer；實測廣州 121ms）
-    9304,   # HGC 環電（CN2/CMI/CTGNet peer）
-    9269,   # HKBN 香港寬頻（CMI/CTGNet peer）
-    3491,   # PCCW 電訊盈科（CN2/CUII/CMI/CTGNet 全有）
+    # ── 大型雲廠（CTGNet/CMI/CUG peer，鄰近節點多）──
+    14061,   # DigitalOcean（CTGNet；SG 152 IP）
+    20473,   # Vultr（CTGNet；JP/SG/KR）
+    31898,   # Oracle Cloud（CTGNet；JP/SG/KR）
+    16276,   # OVH（CMI/CTGNet；SG）
+    63949,   # Linode/Akamai（CMI/CTGNet；JP/SG）
+    16509,   # AWS（163/CMI/CTGNet/CUG；JP/SG/KR）
+    30058,   # FDCservers（CTGNet；SG）
+    9009,    # M247（163/169/CTGNet/CUG；JP/HK/SG）
+    13335,   # Cloudflare（CMI/CTGNet；JP/KR/SG）
+    # ── 中國雲廠（CMI/CTGNet peer）──
+    132203,  # 騰訊雲國際（CMI/CTGNet）
+    45102,   # 阿里雲（163/CMI/CTGNet/CUG）
+    21859,   # Zenlayer（CMI/CTGNet/CUG）
+    136907,  # 華為雲（CMI/CTGNet）
+    # ── 中小型（有骨幹 peer，鄰近節點少）──
+    149440,  # Evoxt（CUG；JP/HK）
+    139659,  # LucidCloud（CTGNet；HK 22 IP）
+    202053,  # UpCloud（CTGNet；SG）
+    25820,   # IT7 Networks（CTGNet/CUG；JP）
+    8075,    # Microsoft Azure（CMI/CTGNet；SG）
+    38136,   # Akari Networks（CMI；TW/SG）
+    139341,  # ACE（CMI/CTGNet；JP/SG）
+    3258,    # xTom Japan（CTGNet/CUG；JP）
+    8888,    # xTom SG（163/CMI/CTGNet/CUG；SG）
+    24482,   # SG.GS（CN2/CMI/CTGNet/CUG；SG）
+    4760,    # HKT（CMI；HK）
 }
+
+# 優選 ASN 只計「中國鄰近地區」嘅 IP：即使 ASN 有 CTGNet/CMI peer，
+# 佢喺 NL/DE/US 嘅 IP 對中國一樣唔優化，計入只會令清單失真。
+PREFERRED_REGIONS = {"HK", "JP", "SG", "TW", "KR", "MO"}
 
 # ASN 說明（README「納入清單」用）：ASN → (分類, 說明)
 ASN_INFO = {
-    4760: ("香港直連", "HKT 香港電訊（CMI 雙向，實測最快）"),
-    139659: ("香港直連", "LucidCloud（CTGNet，實測廣州 121ms）"),
-    9304: ("香港直連", "HGC 環電（CN2/CMI/CTGNet）"),
-    9269: ("香港直連", "HKBN 香港寬頻（CMI/CTGNet）"),
-    3491: ("香港直連", "PCCW 電訊盈科（CN2/CUII/CMI/CTGNet）"),
+    14061: ("大型雲廠", "DigitalOcean（CTGNet；SG 節點多）"),
+    20473: ("大型雲廠", "Vultr（CTGNet；JP/SG/KR）"),
+    31898: ("大型雲廠", "Oracle Cloud（CTGNet；JP/SG/KR）"),
+    16276: ("大型雲廠", "OVH（CMI/CTGNet；SG）"),
+    63949: ("大型雲廠", "Linode / Akamai（CMI/CTGNet；JP/SG）"),
+    16509: ("大型雲廠", "AWS（163/CMI/CTGNet/CUG；JP/SG/KR）"),
+    30058: ("大型雲廠", "FDCservers（CTGNet；SG）"),
+    9009: ("大型雲廠", "M247（163/169/CTGNet/CUG；JP/HK/SG）"),
+    13335: ("大型雲廠", "Cloudflare（CMI/CTGNet；JP/KR/SG）"),
+    132203: ("中國雲廠", "騰訊雲國際（CMI/CTGNet）"),
+    45102: ("中國雲廠", "阿里雲（163/CMI/CTGNet/CUG）"),
+    21859: ("中國雲廠", "Zenlayer（CMI/CTGNet/CUG）"),
+    136907: ("中國雲廠", "華為雲（CMI/CTGNet）"),
+    149440: ("中小型", "Evoxt（CUG；JP/HK）"),
+    139659: ("中小型", "LucidCloud（CTGNet；HK）"),
+    202053: ("中小型", "UpCloud（CTGNet；SG）"),
+    25820: ("中小型", "IT7 Networks（CTGNet/CUG；JP）"),
+    8075: ("中小型", "Microsoft Azure（CMI/CTGNet；SG）"),
+    38136: ("中小型", "Akari Networks（CMI；TW/SG）"),
+    139341: ("中小型", "ACE（CMI/CTGNet；JP/SG）"),
+    3258: ("中小型", "xTom Japan（CTGNet/CUG；JP）"),
+    8888: ("中小型", "xTom SG（163/CMI/CTGNet/CUG；SG）"),
+    24482: ("中小型", "SG.GS（CN2/CMI/CTGNet/CUG；SG）"),
+    4760: ("香港直連", "HKT 香港電訊（CMI；HK）"),
 }

@@ -18,7 +18,7 @@ import shutil
 import unicodedata
 from collections import OrderedDict, defaultdict
 
-from asns import PREFERRED_ASN
+from asns import PREFERRED_ASN, PREFERRED_REGIONS
 from residential import is_residential
 from reformat import asn_all_key, write_entries, rebuild_organized_top
 
@@ -134,7 +134,7 @@ for item in data:
         groups[country][key].append(entry)
         groups_port[port][country][key].append(ip)
 
-        if asn in PREFERRED_ASN:
+        if asn in PREFERRED_ASN and country in PREFERRED_REGIONS:
             groups_asn[country].append(entry)
             if port == 443:
                 groups_asn_443[country].append(ip)
