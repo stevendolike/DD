@@ -61,4 +61,4 @@
 | as56971 network | 25 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/FR/as56971%20network.txt) |
 
 ---
-*最後更新：2026-12-08 14:57 UTC*
+*最後更新：2026-12-08 21:50 UTC*
