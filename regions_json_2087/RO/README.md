@@ -9,4 +9,4 @@
 | FlokiNET ehf | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/RO/FlokiNET%20ehf.txt) |
 
 ---
-*最後更新：2026-12-07 23:41 UTC*
+*最後更新：2026-12-08 04:54 UTC*
