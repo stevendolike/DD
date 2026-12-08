@@ -24,4 +24,4 @@
 | TerraTransit AG | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/BG/TerraTransit%20AG.txt) |
 
 ---
-*最後更新：2026-12-08 04:54 UTC*
+*最後更新：2026-12-08 07:27 UTC*

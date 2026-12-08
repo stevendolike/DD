@@ -26,4 +26,4 @@
 | servinga.com - Estonia | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/EE/servinga.com%20-%20Estonia.txt) |
 
 ---
-*最後更新：2026-12-08 04:54 UTC*
+*最後更新：2026-12-08 07:27 UTC*
