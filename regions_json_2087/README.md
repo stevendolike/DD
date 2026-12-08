@@ -8,9 +8,9 @@
 |------|--------|------|
 | CH | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/CH/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/CH/_all.txt) |
 | CY | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/CY/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/CY/_all.txt) |
-| DE | 174 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/DE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/DE/_all.txt) |
+| DE | 173 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/DE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/DE/_all.txt) |
 | DO | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/DO/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/DO/_all.txt) |
-| FI | 2 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/FI/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/FI/_all.txt) |
+| FI | 3 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/FI/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/FI/_all.txt) |
 | FR | 2 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/FR/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/FR/_all.txt) |
 | GB | 68 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/GB/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/GB/_all.txt) |
 | GE | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/GE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/GE/_all.txt) |
@@ -27,4 +27,4 @@
 | US | 33 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/US/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/US/_all.txt) |
 
 ---
-*最後更新：2026-12-08 07:27 UTC*
+*最後更新：2026-12-08 14:57 UTC*

@@ -6,9 +6,8 @@
 
 | 組織 | 條目數 | Raw URL |
 |------|--------|---------|
-| 3NT SOLUTIONS LLP | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RS/3NT%20SOLUTIONS%20LLP.txt) |
+| 3NT SOLUTIONS LLP | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RS/3NT%20SOLUTIONS%20LLP.txt) |
 | Majordomo in Serbia | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RS/Majordomo%20in%20Serbia.txt) |
-| Majordomo net in Serbia | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RS/Majordomo%20net%20in%20Serbia.txt) |
 
 ---
-*最後更新：2026-12-08 07:27 UTC*
+*最後更新：2026-12-08 14:57 UTC*

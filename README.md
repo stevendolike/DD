@@ -36,16 +36,16 @@
 
 | 分類 | 條數 | 明細 |
 |------|------|------|
-| 📁 全部 Port | 10,968 | [國家列表](regions_json/README.md) |
-| 🔒 Port 443 純 IP | 6,315 | [國家列表](regions_json_443/README.md) |
-| 🔒 Port 2053 純 IP | 974 | [國家列表](regions_json_2053/README.md) |
-| 🔒 Port 2083 純 IP | 522 | [國家列表](regions_json_2083/README.md) |
+| 📁 全部 Port | 10,753 | [國家列表](regions_json/README.md) |
+| 🔒 Port 443 純 IP | 6,121 | [國家列表](regions_json_443/README.md) |
+| 🔒 Port 2053 純 IP | 962 | [國家列表](regions_json_2053/README.md) |
+| 🔒 Port 2083 純 IP | 520 | [國家列表](regions_json_2083/README.md) |
 | 🔒 Port 2087 純 IP | 493 | [國家列表](regions_json_2087/README.md) |
-| 🔒 Port 2096 純 IP | 478 | [國家列表](regions_json_2096/README.md) |
-| 🔒 Port 8443 純 IP | 2,186 | [國家列表](regions_json_8443/README.md) |
-| ⭐ 優選 ASN | 2,417 | [列表](regions_json_preferred_asn/README.md) · [整合全部（ip:port#國家）](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/_all.txt) · [443 目錄](regions_json_preferred_asn_443/README.md) |
-| 🏠 家庭寬帶 | 64 | [列表](regions_json_residential/README.md) · [整合全部（ip:port#國家）](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/_all.txt) · [443 目錄](regions_json_residential_443/README.md) |
-| 🌐 ClientIP 為 IPv4 | 2,386 | [國家列表](regions_json_clientip_v4/README.md) |
+| 🔒 Port 2096 純 IP | 477 | [國家列表](regions_json_2096/README.md) |
+| 🔒 Port 8443 純 IP | 2,180 | [國家列表](regions_json_8443/README.md) |
+| ⭐ 優選 ASN | 2,410 | [列表](regions_json_preferred_asn/README.md) · [整合全部（ip:port#國家）](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/_all.txt) · [443 目錄](regions_json_preferred_asn_443/README.md) |
+| 🏠 家庭寬帶 | 65 | [列表](regions_json_residential/README.md) · [整合全部（ip:port#國家）](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/_all.txt) · [443 目錄](regions_json_residential_443/README.md) |
+| 🌐 ClientIP 為 IPv4 | 2,340 | [國家列表](regions_json_clientip_v4/README.md) |
 
 ---
 
@@ -71,4 +71,4 @@ Fork 之後 repo 內置 [Upstream Sync](.github/workflows/upstream-sync.yml)：�
 如果 GitHub 因 workflow 變更暫停自動更新，手動 Run 一次即可。
 
 ---
-*最後更新：2026-12-08 07:27 UTC*
+*最後更新：2026-12-08 14:57 UTC*
