@@ -18,4 +18,4 @@
 | Selectel Network | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RU/Selectel%20Network.txt) |
 
 ---
-*最後更新：2026-12-09 01:45 UTC*
+*最後更新：2026-12-09 06:31 UTC*
