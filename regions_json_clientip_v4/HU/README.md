@@ -9,4 +9,4 @@
 | VIPY - ByteFly Kft | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/HU/VIPY%20-%20ByteFly%20Kft.txt) |
 
 ---
-*最後更新：2026-12-10 06:10 UTC*
+*最後更新：2026-12-10 10:14 UTC*

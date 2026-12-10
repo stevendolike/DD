@@ -19,4 +19,4 @@
 | ZetServers RO | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RO/ZetServers%20RO.txt) |
 
 ---
-*最後更新：2026-12-10 06:10 UTC*
+*最後更新：2026-12-10 10:14 UTC*
