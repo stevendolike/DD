@@ -11,4 +11,4 @@
 | Majordomo in Serbia | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/RS/Majordomo%20in%20Serbia.txt) |
 
 ---
-*最後更新：2026-12-10 00:43 UTC*
+*最後更新：2026-12-10 06:10 UTC*
