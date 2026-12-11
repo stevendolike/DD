@@ -14,4 +14,4 @@
 | servinga GmbH | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CH/servinga%20GmbH.txt) |
 
 ---
-*最後更新：2026-12-10 18:59 UTC*
+*最後更新：2026-12-11 03:09 UTC*

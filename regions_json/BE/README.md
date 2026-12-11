@@ -10,4 +10,4 @@
 | EDIS IPv6 Infrastructure in Belgium | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/BE/EDIS%20IPv6%20Infrastructure%20in%20Belgium.txt) |
 
 ---
-*最後更新：2026-12-10 18:59 UTC*
+*最後更新：2026-12-11 03:09 UTC*
