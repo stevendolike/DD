@@ -9,4 +9,4 @@
 | BEAFORT LIMITED | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/AM/BEAFORT%20LIMITED.txt) |
 
 ---
-*最後更新：2026-12-11 20:14 UTC*
+*最後更新：2026-12-12 03:07 UTC*

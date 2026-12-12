@@ -9,4 +9,4 @@
 | ALTICE DOMINICANA S.A | 6 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/DO/ALTICE%20DOMINICANA%20S.A.txt) |
 
 ---
-*最後更新：2026-12-11 20:14 UTC*
+*最後更新：2026-12-12 03:07 UTC*

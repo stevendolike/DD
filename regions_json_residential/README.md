@@ -57,4 +57,4 @@
 | Vodafone Broadband | GB | 1 |
 | Ziggo Consumers | NL | 1 |
 ---
-*最後更新：2026-12-11 20:14 UTC*
+*最後更新：2026-12-12 03:07 UTC*

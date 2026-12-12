@@ -12,4 +12,4 @@
 | HUIZE LTD | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/ES/HUIZE%20LTD.txt) |
 
 ---
-*最後更新：2026-12-11 20:14 UTC*
+*最後更新：2026-12-12 03:07 UTC*
