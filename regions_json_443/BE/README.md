@@ -1,12 +1,13 @@
 # BE （純 IP）
 
-**共 1 條** · [返回主頁](../../README.md)
+**共 2 條** · [返回主頁](../../README.md)
 
 [📥 整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/BE/_all.txt)
 
 | 組織 | 條目數 | Raw URL |
 |------|--------|---------|
 | EDIS IPv6 Infrastructure in Belgium | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/BE/EDIS%20IPv6%20Infrastructure%20in%20Belgium.txt) |
+| Google LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/BE/Google%20LLC.txt) |
 
 ---
-*最後更新：2026-12-12 11:45 UTC*
+*最後更新：2026-12-12 19:00 UTC*

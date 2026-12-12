@@ -1,14 +1,14 @@
 # 家庭寬帶（全部 Port）
 
-**共 63 條** · [返回主頁](../README.md)
+**共 60 條** · [返回主頁](../README.md)
 
 📥 [整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/_all.txt)
 
 | 國家 | 條目數 | Raw URL |
 |------|--------|---------|
-| CA | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/CA.txt) |
+| CA | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/CA.txt) |
 | CZ | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/CZ.txt) |
-| DE | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/DE.txt) |
+| DE | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/DE.txt) |
 | DO | 6 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/DO.txt) |
 | FR | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/FR.txt) |
 | GB | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/GB.txt) |
@@ -20,11 +20,11 @@
 | NL | 7 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/NL.txt) |
 | SE | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/SE.txt) |
 | TR | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/TR.txt) |
-| US | 15 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/US.txt) |
+| US | 14 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/US.txt) |
 
 ## 📋 納入清單（命中嘅 ISP 組織）
 
-共 **28** 個 ISP 組織命中（改 `residential.py` 調整關鍵字）
+共 **26** 個 ISP 組織命中（改 `residential.py` 調整關鍵字）
 
 | ISP 組織 | 國家 | 條目數 |
 |---------|------|--------|
@@ -32,9 +32,8 @@
 | AT&T Enterprises, LLC | US | 8 |
 | BBIX IPv6 Network | JP | 2 |
 | CIZGI TELEKOMUNIKASYON ANONIM SIRKETI | TR | 1 |
-| Charter Communications Inc | US | 2 |
+| Charter Communications LLC | US | 2 |
 | Cogeco Cable Canada Inc | CA | 1 |
-| Cogeco Connexion Inc | CA | 1 |
 | Comcast Cable Communications, LLC | US | 2 |
 | Deutsche Telekom AG | DE | 1 |
 | FiberXpress BV | NL | 5 |
@@ -42,7 +41,6 @@
 | Hong Kong Telecommunications (HKT) Limited Mass Internet | HK | 5 |
 | Internetport Sweden AB | SE | 1 |
 | KPN B.V | NL | 1 |
-| MoeDove Broadband - United States | US | 1 |
 | NTT America, Inc | US | 1 |
 | Optimum Online | US | 1 |
 | Orange S.A | FR | 3 |
@@ -52,9 +50,9 @@
 | Shaw Communications | CA | 3 |
 | So-net Service | JP | 1 |
 | Superonline Iletisim Hizmetleri A.S | TR | 2 |
-| Tele Columbus AG | DE | 2 |
+| Tele Columbus AG | DE | 1 |
 | UPC Ceska republika, a.s | CZ | 1 |
 | Vodafone Broadband | GB | 1 |
 | Ziggo Consumers | NL | 1 |
 ---
-*最後更新：2026-12-12 11:45 UTC*
+*最後更新：2026-12-12 19:00 UTC*
