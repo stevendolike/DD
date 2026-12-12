@@ -9,4 +9,4 @@
 | BHS Solutions GmbH | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/IR/BHS%20Solutions%20GmbH.txt) |
 
 ---
-*最後更新：2026-12-12 03:07 UTC*
+*最後更新：2026-12-12 08:07 UTC*
