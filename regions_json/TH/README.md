@@ -9,4 +9,4 @@
 | ReadyIDC CO.,LTD | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/TH/ReadyIDC%20CO.%2CLTD.txt) |
 
 ---
-*最後更新：2026-12-12 19:00 UTC*
+*最後更新：2026-12-13 01:55 UTC*

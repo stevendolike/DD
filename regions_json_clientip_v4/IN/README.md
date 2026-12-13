@@ -14,4 +14,4 @@
 | P.D.R Solutions FZC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/IN/P.D.R%20Solutions%20FZC.txt) |
 
 ---
-*最後更新：2026-12-12 19:00 UTC*
+*最後更新：2026-12-13 01:55 UTC*
