@@ -1,12 +1,12 @@
 # UNKNOWN （純 IP）
 
-**共 28 條** · [返回主頁](../../README.md)
+**共 32 條** · [返回主頁](../../README.md)
 
 [📥 整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/UNKNOWN/_all.txt)
 
 | 組織 | 條目數 | Raw URL |
 |------|--------|---------|
-| UNKNOWN | 28 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/UNKNOWN/UNKNOWN.txt) |
+| UNKNOWN | 32 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/UNKNOWN/UNKNOWN.txt) |
 
 ---
-*最後更新：2026-12-13 09:29 UTC*
+*最後更新：2026-12-13 18:34 UTC*
