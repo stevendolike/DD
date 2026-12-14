@@ -25,7 +25,7 @@
 
 ## 📋 納入清單（命中嘅 ISP 組織）
 
-共 **28** 個 ISP 組織命中（改 `residential.py` 調整關鍵字）
+共 **27** 個 ISP 組織命中（改 `residential.py` 調整關鍵字）
 
 | ISP 組織 | 國家 | 條目數 |
 |---------|------|--------|
@@ -37,7 +37,6 @@
 | Cogeco Cable Canada Inc | CA | 1 |
 | Cogeco Connexion Inc | CA | 1 |
 | Comcast Cable Communications, LLC | US | 2 |
-| Deutsche Telekom AG | DE | 1 |
 | FiberXpress BV | NL | 4 |
 | Free SAS | FR | 1 |
 | Hong Kong Telecommunications (HKT) Limited Mass Internet | HK | 5 |
@@ -52,10 +51,10 @@
 | Shaw Communications | CA | 3 |
 | So-net Service | JP | 1 |
 | Superonline Iletisim Hizmetleri A.S | TR | 2 |
-| Tele Columbus AG | DE | 1 |
+| Tele Columbus AG | DE | 2 |
 | UPC Ceska republika, a.s | CZ | 1 |
 | Viewqwest Pte Ltd | SG | 1 |
 | Vodafone Broadband | GB | 1 |
 | Ziggo Consumers | NL | 1 |
 ---
-*最後更新：2026-12-14 09:53 UTC*
+*最後更新：2026-12-14 20:07 UTC*

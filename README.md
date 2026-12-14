@@ -36,16 +36,16 @@
 
 | 分類 | 條數 | 明細 |
 |------|------|------|
-| 📁 全部 Port | 7,149 | [國家列表](regions_json/README.md) |
-| 🔒 Port 443 純 IP | 4,725 | [國家列表](regions_json_443/README.md) |
-| 🔒 Port 2053 純 IP | 529 | [國家列表](regions_json_2053/README.md) |
-| 🔒 Port 2083 純 IP | 96 | [國家列表](regions_json_2083/README.md) |
+| 📁 全部 Port | 7,114 | [國家列表](regions_json/README.md) |
+| 🔒 Port 443 純 IP | 4,696 | [國家列表](regions_json_443/README.md) |
+| 🔒 Port 2053 純 IP | 530 | [國家列表](regions_json_2053/README.md) |
+| 🔒 Port 2083 純 IP | 97 | [國家列表](regions_json_2083/README.md) |
 | 🔒 Port 2087 純 IP | 69 | [國家列表](regions_json_2087/README.md) |
 | 🔒 Port 2096 純 IP | 53 | [國家列表](regions_json_2096/README.md) |
-| 🔒 Port 8443 純 IP | 1,677 | [國家列表](regions_json_8443/README.md) |
-| ⭐ 優選 ASN | 995 | [列表](regions_json_preferred_asn/README.md) · [整合全部（ip:port#國家）](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/_all.txt) · [443 目錄](regions_json_preferred_asn_443/README.md) |
+| 🔒 Port 8443 純 IP | 1,669 | [國家列表](regions_json_8443/README.md) |
+| ⭐ 優選 ASN | 989 | [列表](regions_json_preferred_asn/README.md) · [整合全部（ip:port#國家）](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_preferred_asn/_all.txt) · [443 目錄](regions_json_preferred_asn_443/README.md) |
 | 🏠 家庭寬帶 | 60 | [列表](regions_json_residential/README.md) · [整合全部（ip:port#國家）](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/_all.txt) · [443 目錄](regions_json_residential_443/README.md) |
-| 🌐 ClientIP 為 IPv4 | 2,254 | [國家列表](regions_json_clientip_v4/README.md) |
+| 🌐 ClientIP 為 IPv4 | 2,256 | [國家列表](regions_json_clientip_v4/README.md) |
 
 ---
 
@@ -71,4 +71,4 @@ Fork 之後 repo 內置 [Upstream Sync](.github/workflows/upstream-sync.yml)：�
 如果 GitHub 因 workflow 變更暫停自動更新，手動 Run 一次即可。
 
 ---
-*最後更新：2026-12-14 09:53 UTC*
+*最後更新：2026-12-14 20:07 UTC*
