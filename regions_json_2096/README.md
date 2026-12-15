@@ -23,4 +23,4 @@
 | US | 12 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2096/US/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2096/US/_all.txt) |
 
 ---
-*最後更新：2026-12-15 07:28 UTC*
+*最後更新：2026-12-15 12:33 UTC*
