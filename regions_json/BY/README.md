@@ -10,4 +10,4 @@
 | LLC Raccoon technology | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/BY/LLC%20Raccoon%20technology.txt) |
 
 ---
-*最後更新：2026-12-16 04:42 UTC*
+*最後更新：2026-12-16 07:39 UTC*
