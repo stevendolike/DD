@@ -9,4 +9,4 @@
 | HostPapa | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/IE/HostPapa.txt) |
 
 ---
-*最後更新：2026-12-16 07:39 UTC*
+*最後更新：2026-12-16 09:43 UTC*

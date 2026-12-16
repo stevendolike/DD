@@ -192,4 +192,4 @@
 | www.fornex.com, Fornex Hosting S.L | 8 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/NL/www.fornex.com%2C%20Fornex%20Hosting%20S.L.txt) |
 
 ---
-*最後更新：2026-12-16 07:39 UTC*
+*最後更新：2026-12-16 09:43 UTC*
