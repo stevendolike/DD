@@ -12,4 +12,4 @@
 | MivoCloud | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/MD/MivoCloud.txt) |
 
 ---
-*最後更新：2026-12-15 23:54 UTC*
+*最後更新：2026-12-16 04:42 UTC*
