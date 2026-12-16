@@ -32,4 +32,4 @@
 | ZENLA-1 | 16 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/SG/ZENLA-1.txt) |
 
 ---
-*最後更新：2026-12-16 19:50 UTC*
+*最後更新：2026-12-16 22:58 UTC*
