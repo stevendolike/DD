@@ -21,4 +21,4 @@
 | Yandex.Cloud LLC | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/KZ/Yandex.Cloud%20LLC.txt) |
 
 ---
-*最後更新：2026-12-17 20:25 UTC*
+*最後更新：2026-12-18 01:17 UTC*

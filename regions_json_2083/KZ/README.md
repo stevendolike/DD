@@ -10,4 +10,4 @@
 | HostLab LLC | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2083/KZ/HostLab%20LLC.txt) |
 
 ---
-*最後更新：2026-12-17 20:25 UTC*
+*最後更新：2026-12-18 01:17 UTC*
