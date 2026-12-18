@@ -1,6 +1,6 @@
 # 家庭寬帶（全部 Port）
 
-**共 59 條** · [返回主頁](../README.md)
+**共 60 條** · [返回主頁](../README.md)
 
 📥 [整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/_all.txt)
 
@@ -19,6 +19,7 @@
 | KR | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/KR.txt) |
 | NL | 6 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/NL.txt) |
 | SE | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/SE.txt) |
+| SG | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/SG.txt) |
 | TR | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/TR.txt) |
 | US | 14 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/US.txt) |
 
@@ -34,7 +35,6 @@
 | CIZGI TELEKOMUNIKASYON ANONIM SIRKETI | TR | 1 |
 | Charter Communications LLC | US | 2 |
 | Cogeco Cable Canada Inc | CA | 1 |
-| Cogeco Connexion Inc | CA | 1 |
 | Comcast Cable Communications, LLC | US | 2 |
 | FiberXpress BV | NL | 4 |
 | Free SAS | FR | 1 |
@@ -48,12 +48,13 @@
 | PT. Telekomunikasi Selular (Telkomsel) Indonesia | ID | 1 |
 | SILKNET BROADBAND | GE | 3 |
 | SK Broadband Co Ltd | KR | 5 |
-| Shaw Communications | CA | 3 |
+| Shaw Communications | CA | 4 |
 | So-net Service | JP | 1 |
 | Superonline Iletisim Hizmetleri A.S | TR | 2 |
 | Tele Columbus AG | DE | 1 |
 | UPC Ceska republika, a.s | CZ | 1 |
+| Viewqwest Pte Ltd | SG | 1 |
 | Vodafone Broadband | GB | 1 |
 | Ziggo Consumers | NL | 1 |
 ---
-*最後更新：2026-12-18 01:17 UTC*
+*最後更新：2026-12-18 10:07 UTC*
