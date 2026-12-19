@@ -18,4 +18,4 @@
 | RouterHosting LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/AE/RouterHosting%20LLC.txt) |
 
 ---
-*最後更新：2026-12-19 09:41 UTC*
+*最後更新：2026-12-19 15:25 UTC*
