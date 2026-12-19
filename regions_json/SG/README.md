@@ -1,6 +1,6 @@
 # SG
 
-**共 289 條** · [返回主頁](../../README.md)
+**共 292 條** · [返回主頁](../../README.md)
 
 [📥 整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/_all.txt) · [🔒 整合 443 純 IP](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/_all_443.txt)
 
@@ -15,11 +15,11 @@
 | ACEVILLE PTE.LTD | 10 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/ACEVILLE%20PTE.LTD.txt) |
 | AKILE LTD | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/AKILE%20LTD.txt) |
 | Akamai Connected Cloud _ Linode | 10 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Akamai%20Connected%20Cloud%20_%20Linode.txt) |
-| Akari Networks (Singapore) | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Akari%20Networks%20%28Singapore%29.txt) |
+| Akari Networks (Singapore) | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Akari%20Networks%20%28Singapore%29.txt) |
 | AkileCloud SG | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/AkileCloud%20SG.txt) |
 | Alibaba Cloud (Singapore) Private Limited | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Alibaba%20Cloud%20%28Singapore%29%20Private%20Limited.txt) |
 | Alibaba Cloud LLC | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Alibaba%20Cloud%20LLC.txt) |
-| Amazon.com, Inc | 12 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Amazon.com%2C%20Inc.txt) |
+| Amazon.com, Inc | 13 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Amazon.com%2C%20Inc.txt) |
 | BAGE CLOUD LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/BAGE%20CLOUD%20LLC.txt) |
 | Baxet Group Inc | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Baxet%20Group%20Inc.txt) |
 | ByteVirt LLC | 8 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/ByteVirt%20LLC.txt) |
@@ -28,7 +28,7 @@
 | Contabo GmbH | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Contabo%20GmbH.txt) |
 | DATAWAVE GLOBAL LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/DATAWAVE%20GLOBAL%20LLC.txt) |
 | Datacamp Limited | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Datacamp%20Limited.txt) |
-| DigitalOcean, LLC | 67 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/DigitalOcean%2C%20LLC.txt) |
+| DigitalOcean, LLC | 66 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/DigitalOcean%2C%20LLC.txt) |
 | FDCservers.net | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/FDCservers.net.txt) |
 | FIRST SERVER, SOCIEDAD LIMITADA | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/FIRST%20SERVER%2C%20SOCIEDAD%20LIMITADA.txt) |
 | GREEN FLOID LLC | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/GREEN%20FLOID%20LLC.txt) |
@@ -49,13 +49,14 @@
 | PRIVATE CUSTOMER | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/PRIVATE%20CUSTOMER.txt) |
 | SAKURA COMMUNICATIONS PTE. LTD | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/SAKURA%20COMMUNICATIONS%20PTE.%20LTD.txt) |
 | The Constant Company, LLC | 20 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/The%20Constant%20Company%2C%20LLC.txt) |
+| UCUL-SG | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/UCUL-SG.txt) |
 | UpCloud Ltd | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/UpCloud%20Ltd.txt) |
 | Viewqwest Pte Ltd | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Viewqwest%20Pte%20Ltd.txt) |
-| Vultr Holdings, LLC | 8 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Vultr%20Holdings%2C%20LLC.txt) |
+| Vultr Holdings, LLC | 7 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/Vultr%20Holdings%2C%20LLC.txt) |
 | WEBHORIZON | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/WEBHORIZON.txt) |
 | ZENLA-1 | 16 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/ZENLA-1.txt) |
 | netcup GmbH | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/netcup%20GmbH.txt) |
 | xTom Pty Ltd | 6 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/SG/xTom%20Pty%20Ltd.txt) |
 
 ---
-*最後更新：2026-12-19 01:04 UTC*
+*最後更新：2026-12-19 09:41 UTC*

@@ -1,6 +1,6 @@
 # 家庭寬帶（全部 Port）
 
-**共 60 條** · [返回主頁](../README.md)
+**共 59 條** · [返回主頁](../README.md)
 
 📥 [整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/_all.txt)
 
@@ -21,11 +21,11 @@
 | SE | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/SE.txt) |
 | SG | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/SG.txt) |
 | TR | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/TR.txt) |
-| US | 14 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/US.txt) |
+| US | 13 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/US.txt) |
 
 ## 📋 納入清單（命中嘅 ISP 組織）
 
-共 **27** 個 ISP 組織命中（改 `residential.py` 調整關鍵字）
+共 **26** 個 ISP 組織命中（改 `residential.py` 調整關鍵字）
 
 | ISP 組織 | 國家 | 條目數 |
 |---------|------|--------|
@@ -41,7 +41,6 @@
 | Hong Kong Telecommunications (HKT) Limited Mass Internet | HK | 5 |
 | Internetport Sweden AB | SE | 1 |
 | KPN B.V | NL | 1 |
-| MoeDove Broadband - United States | US | 1 |
 | NTT America, Inc | US | 1 |
 | Optimum Online | US | 1 |
 | Orange S.A | FR | 3 |
@@ -57,4 +56,4 @@
 | Vodafone Broadband | GB | 1 |
 | Ziggo Consumers | NL | 1 |
 ---
-*最後更新：2026-12-19 01:04 UTC*
+*最後更新：2026-12-19 09:41 UTC*
