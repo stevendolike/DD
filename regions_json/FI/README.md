@@ -57,4 +57,4 @@
 | u1host Finland | 24 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/FI/u1host%20Finland.txt) |
 
 ---
-*最後更新：2026-12-19 19:39 UTC*
+*最後更新：2026-12-20 00:35 UTC*
