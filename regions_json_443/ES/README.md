@@ -24,4 +24,4 @@
 | UltaHost | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/ES/UltaHost.txt) |
 
 ---
-*最後更新：2026-12-21 19:43 UTC*
+*最後更新：2026-12-21 22:54 UTC*
