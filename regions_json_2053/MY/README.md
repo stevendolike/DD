@@ -9,4 +9,4 @@
 | Alibaba Cloud LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/MY/Alibaba%20Cloud%20LLC.txt) |
 
 ---
-*最後更新：2026-12-22 10:53 UTC*
+*最後更新：2026-12-22 17:27 UTC*

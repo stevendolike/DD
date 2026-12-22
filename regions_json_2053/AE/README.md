@@ -10,4 +10,4 @@
 | Oneprovider.com - Dubai Infrastructure | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/AE/Oneprovider.com%20-%20Dubai%20Infrastructure.txt) |
 
 ---
-*最後更新：2026-12-22 10:53 UTC*
+*最後更新：2026-12-22 17:27 UTC*
