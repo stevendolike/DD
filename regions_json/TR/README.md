@@ -28,4 +28,4 @@
 | White Label Services, LLC | 8 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/TR/White%20Label%20Services%2C%20LLC.txt) |
 
 ---
-*最後更新：2026-12-22 21:20 UTC*
+*最後更新：2026-12-23 01:59 UTC*

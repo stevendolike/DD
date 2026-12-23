@@ -10,4 +10,4 @@
 | Angelnet Limited | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/IE/Angelnet%20Limited.txt) |
 
 ---
-*最後更新：2026-12-22 21:20 UTC*
+*最後更新：2026-12-23 01:59 UTC*
