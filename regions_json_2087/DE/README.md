@@ -14,4 +14,4 @@
 | u1host ltd | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/DE/u1host%20ltd.txt) |
 
 ---
-*最後更新：2026-12-24 17:07 UTC*
+*最後更新：2026-12-24 21:11 UTC*

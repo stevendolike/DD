@@ -57,4 +57,4 @@
 | US | 220 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_8443/US/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/US/_all.txt) |
 
 ---
-*最後更新：2026-12-24 17:07 UTC*
+*最後更新：2026-12-24 21:11 UTC*
