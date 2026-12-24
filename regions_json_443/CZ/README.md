@@ -18,4 +18,4 @@
 | SmartApe OU | 24 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/CZ/SmartApe%20OU.txt) |
 
 ---
-*最後更新：2026-12-24 10:59 UTC*
+*最後更新：2026-12-24 17:07 UTC*
