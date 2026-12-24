@@ -25,4 +25,4 @@
 | Vultr Holdings, LLC | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/CA/Vultr%20Holdings%2C%20LLC.txt) |
 
 ---
-*最後更新：2026-12-23 21:10 UTC*
+*最後更新：2026-12-24 02:18 UTC*
