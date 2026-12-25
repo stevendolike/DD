@@ -18,4 +18,4 @@
 | Superonline Iletisim Hizmetleri A.S | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/TR/Superonline%20Iletisim%20Hizmetleri%20A.S.txt) |
 
 ---
-*最後更新：2026-12-24 21:11 UTC*
+*最後更新：2026-12-25 02:15 UTC*
