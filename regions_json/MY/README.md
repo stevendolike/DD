@@ -12,4 +12,4 @@
 | Hostinger Operations UAB | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/MY/Hostinger%20Operations%20UAB.txt) |
 
 ---
-*最後更新：2026-12-25 02:15 UTC*
+*最後更新：2026-12-25 11:10 UTC*
