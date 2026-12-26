@@ -14,4 +14,4 @@
 | Hong Kong Telecommunications (HKT) Limited Mass Internet | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/HK/Hong%20Kong%20Telecommunications%20%28HKT%29%20Limited%20Mass%20Internet.txt) |
 
 ---
-*最後更新：2026-12-25 21:12 UTC*
+*最後更新：2026-12-26 02:05 UTC*

@@ -19,4 +19,4 @@
 | Time-Host Ltd | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RU/Time-Host%20Ltd.txt) |
 
 ---
-*最後更新：2026-12-25 21:12 UTC*
+*最後更新：2026-12-26 02:05 UTC*
