@@ -1,6 +1,6 @@
 # Port 2083 純 IP（純 IP）
 
-**共 85 條** · [返回主頁](../README.md)
+**共 83 條** · [返回主頁](../README.md)
 
 📥 [整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2083/_all.txt)
 
@@ -21,10 +21,10 @@
 | LV | 2 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2083/LV/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2083/LV/_all.txt) |
 | NL | 8 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2083/NL/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2083/NL/_all.txt) |
 | PL | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2083/PL/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2083/PL/_all.txt) |
-| SE | 4 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2083/SE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2083/SE/_all.txt) |
+| SE | 3 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2083/SE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2083/SE/_all.txt) |
 | TR | 2 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2083/TR/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2083/TR/_all.txt) |
 | UNKNOWN | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2083/UNKNOWN/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2083/UNKNOWN/_all.txt) |
-| US | 13 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2083/US/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2083/US/_all.txt) |
+| US | 12 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2083/US/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2083/US/_all.txt) |
 
 ---
-*最後更新：2026-12-26 02:05 UTC*
+*最後更新：2026-12-26 10:40 UTC*

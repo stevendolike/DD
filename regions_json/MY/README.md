@@ -1,6 +1,6 @@
 # MY
 
-**共 9 條** · [返回主頁](../../README.md)
+**共 10 條** · [返回主頁](../../README.md)
 
 [📥 整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/MY/_all.txt) · [🔒 整合 443 純 IP](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/MY/_all_443.txt)
 
@@ -10,6 +10,7 @@
 | Alibaba Cloud LLC | 2 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/MY/Alibaba%20Cloud%20LLC.txt) |
 | BRANDON MAXWELL LOOI | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/MY/BRANDON%20MAXWELL%20LOOI.txt) |
 | Hostinger Operations UAB | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/MY/Hostinger%20Operations%20UAB.txt) |
+| ZL KUL 20261124 1 | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/MY/ZL%20KUL%2020261124%201.txt) |
 
 ---
-*最後更新：2026-12-26 02:05 UTC*
+*最後更新：2026-12-26 10:40 UTC*

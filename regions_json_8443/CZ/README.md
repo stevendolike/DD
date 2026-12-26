@@ -1,15 +1,16 @@
 # CZ （純 IP）
 
-**共 9 條** · [返回主頁](../../README.md)
+**共 10 條** · [返回主頁](../../README.md)
 
 [📥 整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CZ/_all.txt)
 
 | 組織 | 條目數 | Raw URL |
 |------|--------|---------|
 | HOST-TELECOM.COM s.r.o | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CZ/HOST-TELECOM.COM%20s.r.o.txt) |
+| Jan Stetina | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CZ/Jan%20Stetina.txt) |
 | SmartApe OU | 6 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CZ/SmartApe%20OU.txt) |
 | UPC Ceska republika, a.s | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CZ/UPC%20Ceska%20republika%2C%20a.s.txt) |
 | Zoner webhosting and serverhosting services | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/CZ/Zoner%20webhosting%20and%20serverhosting%20services.txt) |
 
 ---
-*最後更新：2026-12-26 02:05 UTC*
+*最後更新：2026-12-26 10:40 UTC*
