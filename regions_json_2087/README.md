@@ -1,6 +1,6 @@
 # Port 2087 純 IP（純 IP）
 
-**共 63 條** · [返回主頁](../README.md)
+**共 62 條** · [返回主頁](../README.md)
 
 📥 [整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/_all.txt)
 
@@ -23,9 +23,8 @@
 | PL | 3 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/PL/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/PL/_all.txt) |
 | RO | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/RO/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/RO/_all.txt) |
 | SE | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/SE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/SE/_all.txt) |
-| TR | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/TR/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/TR/_all.txt) |
 | UNKNOWN | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/UNKNOWN/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/UNKNOWN/_all.txt) |
 | US | 11 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_2087/US/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2087/US/_all.txt) |
 
 ---
-*最後更新：2026-12-28 01:58 UTC*
+*最後更新：2026-12-28 12:34 UTC*
