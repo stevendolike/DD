@@ -15,4 +15,4 @@
 | LEASEWEB SINGAPORE PTE. LTD | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/SG/LEASEWEB%20SINGAPORE%20PTE.%20LTD.txt) |
 
 ---
-*最後更新：2026-12-28 12:34 UTC*
+*最後更新：2026-12-28 20:41 UTC*

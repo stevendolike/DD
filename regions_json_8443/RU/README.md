@@ -15,4 +15,4 @@
 | VDSka hosting | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/RU/VDSka%20hosting.txt) |
 
 ---
-*最後更新：2026-12-28 12:34 UTC*
+*最後更新：2026-12-28 20:41 UTC*
