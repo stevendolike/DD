@@ -22,4 +22,4 @@
 | Wavecom Infrastructure | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/EE/Wavecom%20Infrastructure.txt) |
 
 ---
-*最後更新：2026-12-29 11:46 UTC*
+*最後更新：2026-12-29 17:48 UTC*
