@@ -22,4 +22,4 @@
 | Zoner webhosting and serverhosting services | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/CZ/Zoner%20webhosting%20and%20serverhosting%20services.txt) |
 
 ---
-*最後更新：2026-12-29 17:48 UTC*
+*最後更新：2026-12-29 22:05 UTC*
