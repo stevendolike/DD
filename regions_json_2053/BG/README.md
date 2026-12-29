@@ -8,7 +8,7 @@
 |------|--------|---------|
 | Cifrova Kabelna Korporacia EOOD | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/BG/Cifrova%20Kabelna%20Korporacia%20EOOD.txt) |
 | FIRST SERVER, SOCIEDAD LIMITADA | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/BG/FIRST%20SERVER%2C%20SOCIEDAD%20LIMITADA.txt) |
-| Green Floid LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/BG/Green%20Floid%20LLC.txt) |
+| GREEN FLOID LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/BG/GREEN%20FLOID%20LLC.txt) |
 
 ---
-*最後更新：2026-12-29 04:09 UTC*
+*最後更新：2026-12-29 11:46 UTC*

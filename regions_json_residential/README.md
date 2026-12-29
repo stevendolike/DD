@@ -1,6 +1,6 @@
 # 家庭寬帶（全部 Port）
 
-**共 57 條** · [返回主頁](../README.md)
+**共 58 條** · [返回主頁](../README.md)
 
 📥 [整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/_all.txt)
 
@@ -14,7 +14,7 @@
 | FR | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/FR.txt) |
 | GB | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/GB.txt) |
 | GE | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/GE.txt) |
-| HK | 4 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/HK.txt) |
+| HK | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/HK.txt) |
 | ID | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/ID.txt) |
 | JP | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/JP.txt) |
 | KR | 5 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_residential/KR.txt) |
@@ -40,7 +40,7 @@
 | Comcast Cable Communications, LLC | US | 2 |
 | FiberXpress BV | NL | 4 |
 | Free SAS | FR | 1 |
-| Hong Kong Telecommunications (HKT) Limited Mass Internet | HK | 4 |
+| Hong Kong Telecommunications (HKT) Limited Mass Internet | HK | 5 |
 | Internetport Sweden AB | SE | 1 |
 | KPN B.V | NL | 1 |
 | NTT America, Inc | US | 1 |
@@ -58,4 +58,4 @@
 | Vodafone Broadband | GB | 1 |
 | Ziggo Consumers | NL | 1 |
 ---
-*最後更新：2026-12-29 04:09 UTC*
+*最後更新：2026-12-29 11:46 UTC*
