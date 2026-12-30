@@ -51,4 +51,4 @@
 | YUNYOO LTD | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/GB/YUNYOO%20LTD.txt) |
 
 ---
-*最後更新：2026-12-29 22:05 UTC*
+*最後更新：2026-12-30 02:31 UTC*

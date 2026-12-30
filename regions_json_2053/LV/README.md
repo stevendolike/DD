@@ -15,4 +15,4 @@
 | Subnet Digital LLC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2053/LV/Subnet%20Digital%20LLC.txt) |
 
 ---
-*最後更新：2026-12-29 22:05 UTC*
+*最後更新：2026-12-30 02:31 UTC*
