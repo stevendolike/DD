@@ -1,13 +1,12 @@
 # RS （純 IP）
 
-**共 2 條** · [返回主頁](../../README.md)
+**共 1 條** · [返回主頁](../../README.md)
 
 [📥 整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/RS/_all.txt)
 
 | 組織 | 條目數 | Raw URL |
 |------|--------|---------|
-| ALEKSEI FEDOROV PR KRUSEVAC | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/RS/ALEKSEI%20FEDOROV%20PR%20KRUSEVAC.txt) |
 | Majordomo in Serbia | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_8443/RS/Majordomo%20in%20Serbia.txt) |
 
 ---
-*最後更新：2026-12-30 02:31 UTC*
+*最後更新：2026-12-30 11:23 UTC*
