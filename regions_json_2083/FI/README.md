@@ -11,4 +11,4 @@
 | Hetzner Online GmbH | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_2083/FI/Hetzner%20Online%20GmbH.txt) |
 
 ---
-*最後更新：2026-12-30 21:56 UTC*
+*最後更新：2026-12-31 02:18 UTC*
