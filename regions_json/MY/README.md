@@ -14,4 +14,4 @@
 | ZL KUL 20261124 1 | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json/MY/ZL%20KUL%2020261124%201.txt) |
 
 ---
-*最後更新：2026-12-31 21:46 UTC*
+*最後更新：2027-01-01 02:31 UTC*
