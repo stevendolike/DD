@@ -9,4 +9,4 @@
 | ACE | 3 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/BR/ACE.txt) |
 
 ---
-*最後更新：2027-01-01 18:00 UTC*
+*最後更新：2027-01-01 22:02 UTC*

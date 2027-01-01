@@ -35,4 +35,4 @@
 | freakhosting.com | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/PL/freakhosting.com.txt) |
 
 ---
-*最後更新：2027-01-01 18:00 UTC*
+*最後更新：2027-01-01 22:02 UTC*
