@@ -1,6 +1,6 @@
 # Port 443 純 IP（純 IP）
 
-**共 4,148 條** · [返回主頁](../README.md)
+**共 4,164 條** · [返回主頁](../README.md)
 
 📥 [整合全部](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/_all.txt)
 
@@ -9,63 +9,63 @@
 | AE | 6 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/AE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/AE/_all.txt) |
 | AM | 2 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/AM/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/AM/_all.txt) |
 | AR | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/AR/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/AR/_all.txt) |
-| AT | 28 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/AT/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/AT/_all.txt) |
+| AT | 29 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/AT/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/AT/_all.txt) |
 | AU | 23 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/AU/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/AU/_all.txt) |
 | AZ | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/AZ/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/AZ/_all.txt) |
 | BE | 2 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/BE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/BE/_all.txt) |
-| BG | 28 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/BG/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/BG/_all.txt) |
+| BG | 29 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/BG/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/BG/_all.txt) |
 | BR | 5 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/BR/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/BR/_all.txt) |
 | BY | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/BY/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/BY/_all.txt) |
-| CA | 47 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/CA/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/CA/_all.txt) |
+| CA | 46 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/CA/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/CA/_all.txt) |
 | CH | 59 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/CH/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/CH/_all.txt) |
 | CL | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/CL/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/CL/_all.txt) |
 | CY | 4 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/CY/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/CY/_all.txt) |
-| CZ | 36 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/CZ/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/CZ/_all.txt) |
-| DE | 783 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/DE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/DE/_all.txt) |
-| DK | 16 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/DK/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/DK/_all.txt) |
+| CZ | 34 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/CZ/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/CZ/_all.txt) |
+| DE | 780 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/DE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/DE/_all.txt) |
+| DK | 17 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/DK/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/DK/_all.txt) |
 | DO | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/DO/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/DO/_all.txt) |
-| EE | 42 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/EE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/EE/_all.txt) |
+| EE | 43 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/EE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/EE/_all.txt) |
 | EG | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/EG/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/EG/_all.txt) |
 | ES | 25 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/ES/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/ES/_all.txt) |
-| FI | 395 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/FI/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/FI/_all.txt) |
-| FR | 131 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/FR/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/FR/_all.txt) |
-| GB | 175 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/GB/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/GB/_all.txt) |
-| GR | 7 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/GR/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/GR/_all.txt) |
-| HK | 57 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/HK/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/HK/_all.txt) |
+| FI | 392 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/FI/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/FI/_all.txt) |
+| FR | 132 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/FR/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/FR/_all.txt) |
+| GB | 172 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/GB/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/GB/_all.txt) |
+| GR | 4 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/GR/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/GR/_all.txt) |
+| HK | 55 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/HK/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/HK/_all.txt) |
 | HU | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/HU/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/HU/_all.txt) |
 | ID | 3 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/ID/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/ID/_all.txt) |
 | IE | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/IE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/IE/_all.txt) |
 | IL | 4 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/IL/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/IL/_all.txt) |
-| IN | 29 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/IN/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/IN/_all.txt) |
+| IN | 31 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/IN/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/IN/_all.txt) |
 | IS | 3 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/IS/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/IS/_all.txt) |
 | IT | 15 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/IT/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/IT/_all.txt) |
-| JP | 172 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/JP/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/JP/_all.txt) |
+| JP | 174 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/JP/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/JP/_all.txt) |
 | KG | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/KG/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/KG/_all.txt) |
 | KR | 22 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/KR/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/KR/_all.txt) |
-| KZ | 44 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/KZ/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/KZ/_all.txt) |
+| KZ | 45 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/KZ/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/KZ/_all.txt) |
 | LT | 12 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/LT/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/LT/_all.txt) |
-| LV | 120 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/LV/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/LV/_all.txt) |
+| LV | 119 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/LV/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/LV/_all.txt) |
 | MD | 7 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/MD/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/MD/_all.txt) |
 | MX | 4 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/MX/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/MX/_all.txt) |
 | MY | 3 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/MY/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/MY/_all.txt) |
 | NG | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/NG/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/NG/_all.txt) |
-| NL | 715 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/NL/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/NL/_all.txt) |
+| NL | 714 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/NL/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/NL/_all.txt) |
 | NZ | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/NZ/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/NZ/_all.txt) |
 | PH | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/PH/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/PH/_all.txt) |
-| PL | 96 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/PL/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/PL/_all.txt) |
-| RO | 15 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/RO/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RO/_all.txt) |
+| PL | 94 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/PL/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/PL/_all.txt) |
+| RO | 16 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/RO/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RO/_all.txt) |
 | RS | 5 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/RS/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RS/_all.txt) |
 | RU | 12 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/RU/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/RU/_all.txt) |
 | SA | 1 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/SA/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/SA/_all.txt) |
-| SE | 49 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/SE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/SE/_all.txt) |
-| SG | 237 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/SG/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/SG/_all.txt) |
+| SE | 48 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/SE/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/SE/_all.txt) |
+| SG | 240 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/SG/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/SG/_all.txt) |
 | TH | 4 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/TH/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/TH/_all.txt) |
 | TR | 12 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/TR/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/TR/_all.txt) |
 | TW | 8 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/TW/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/TW/_all.txt) |
-| UNKNOWN | 32 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/UNKNOWN/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/UNKNOWN/_all.txt) |
-| US | 636 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/US/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/US/_all.txt) |
+| UNKNOWN | 36 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/UNKNOWN/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/UNKNOWN/_all.txt) |
+| US | 656 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/US/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/US/_all.txt) |
 | VN | 3 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/VN/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/VN/_all.txt) |
 | ZA | 2 | [列表](https://github.com/stevendolike/DD/blob/main/regions_json_443/ZA/README.md) · [all](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_443/ZA/_all.txt) |
 
 ---
-*最後更新：2027-01-01 02:31 UTC*
+*最後更新：2027-01-01 11:55 UTC*
