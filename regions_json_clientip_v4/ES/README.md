@@ -18,4 +18,4 @@
 | UltaHost | 1 | [raw](https://raw.githubusercontent.com/stevendolike/DD/main/regions_json_clientip_v4/ES/UltaHost.txt) |
 
 ---
-*最後更新：2027-01-01 22:02 UTC*
+*最後更新：2027-01-02 02:29 UTC*
